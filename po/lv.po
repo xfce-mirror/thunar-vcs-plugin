@@ -30,7 +30,7 @@ msgstr "Pievienot"
 
 #: thunar-vcs-plugin/tvp-git-action.c:219
 msgid "Add file contents to the index"
-msgstr "Pievienot faila saturu indeksam"
+msgstr "Pievienot datnes saturu indeksam"
 
 #: thunar-vcs-plugin/tvp-git-action.c:222
 #: thunar-vcs-plugin/tvp-svn-action.c:259 tvp-git-helper/main.c:153
@@ -42,7 +42,7 @@ msgstr "Vainot"
 #: thunar-vcs-plugin/tvp-git-action.c:222
 #: thunar-vcs-plugin/tvp-svn-action.c:259
 msgid "Show what revision and author last modified each line of a file"
-msgstr "Rādīt, kurā revīzijā un kurš autors pēdējais mainīja katru faila rindu"
+msgstr "Rādīt, kurā revīzijā un kurš autors pēdējais mainīja katru datnes rindu"
 
 #: thunar-vcs-plugin/tvp-git-action.c:224 tvp-git-helper/main.c:157
 #: tvp-git-helper/tgh-branch-dialog.c:136
@@ -63,7 +63,7 @@ msgstr "Uzkopt"
 
 #: thunar-vcs-plugin/tvp-git-action.c:226
 msgid "Remove untracked files from the working tree"
-msgstr "Noņemt neizsekotos failus no darba koka"
+msgstr "Noņemt neizsekotās datnes no darba koka"
 
 #: thunar-vcs-plugin/tvp-git-action.c:228 tvp-git-helper/main.c:165
 #: tvp-git-helper/tgh-clone.c:111
@@ -104,7 +104,7 @@ msgstr "Pārvietot"
 
 #: thunar-vcs-plugin/tvp-git-action.c:237
 msgid "Move or rename a file, a directory, or a symlink"
-msgstr "Pārvietot vai pārdēvēt failu, mapi vai simbolisko saiti"
+msgstr "Pārvietot vai pārdēvēt datni, mapi vai simbolisko saiti"
 
 #. unimplemented: add_subaction(item, menu, "tvp::git::pull", _("Pull"),
 #. _("Pull"), NULL, _("Pull"));
@@ -162,7 +162,7 @@ msgstr "GIT"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:254
 msgid "Add files, directories, or symbolic links"
-msgstr "Pievienot failus, mapes vai simboliskās saites"
+msgstr "Pievienot datnes, mapes vai simboliskās saites"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:276 tvp-svn-helper/main.c:265
 #: tvp-svn-helper/tsh-checkout.c:102 tvp-svn-helper/tsh-checkout.c:114
@@ -198,7 +198,7 @@ msgstr "Kopēt"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:291
 msgid "Copy a file or directory in a working copy or in the repository"
-msgstr "Kopēt failu vai mapi darba kopijā vai repozitorijā"
+msgstr "Kopēt datni vai mapi darba kopijā vai repozitorijā"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:296 tvp-svn-helper/main.c:281
 #: tvp-svn-helper/tsh-delete.c:141 tvp-svn-helper/tsh-delete.c:154
@@ -234,7 +234,7 @@ msgstr "Importēt"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:311
 msgid "Commit an unversioned file or tree into the repository"
-msgstr "Iesniegt repozitorijā neversionētu failu vai koku"
+msgstr "Iesniegt repozitorijā neversionētu datņu vai koku"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:326 tvp-svn-helper/main.c:297
 #: tvp-svn-helper/tsh-lock.c:134 tvp-svn-helper/tsh-lock-dialog.c:66
@@ -249,7 +249,7 @@ msgstr "Bloķēt darba kopijas ceļus repozitorijā, lai neviens cits lietotājs
 
 #: thunar-vcs-plugin/tvp-svn-action.c:346
 msgid "Move a file or directory"
-msgstr "Pārvietot failu vai mapi"
+msgstr "Pārvietot datni vai mapi"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:357
 msgid "Edit Properties"
@@ -276,12 +276,12 @@ msgstr "Atrisināts"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:368
 msgid "Remove \"conflicted\" state on working copy files or directories"
-msgstr "Noņemt „konflikta” stāvokli darba kopijas failiem vai mapēm"
+msgstr "Noņemt „konflikta” stāvokli darba kopijas datnēm vai mapēm"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:378 tvp-svn-helper/main.c:321
 #: tvp-svn-helper/tsh-revert.c:124 tvp-svn-helper/tsh-revert.c:137
 msgid "Revert"
-msgstr "Atsaukt"
+msgstr "Atgriezt"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:378
 msgid "Undo all local edits"
@@ -380,7 +380,7 @@ msgstr "Tukšs"
 #. out
 #: thunar-vcs-plugin/tvp-svn-property-page.c:347
 msgid "Files"
-msgstr "Faili"
+msgstr "Datnes"
 
 #. Translators: svn recursion depth infotmation
 #. * Immediates depth means this file/direcotry and all of it's files and
@@ -579,15 +579,15 @@ msgstr "Noņemt mapes."
 
 #: tvp-git-helper/tgh-clean-dialog.c:63
 msgid "Exclude ignored files"
-msgstr "Izslēgt ignorētos failus"
+msgstr "Izslēgt ignorētās datnes"
 
 #: tvp-git-helper/tgh-clean-dialog.c:71
 msgid "Include ignored files"
-msgstr "Iekļaut ignorētos failus"
+msgstr "Iekļaut ignorētās datnes"
 
 #: tvp-git-helper/tgh-clean-dialog.c:77
 msgid "Only ignored files"
-msgstr "Tikai ignorētie faili"
+msgstr "Tikai ignorētās datnes"
 
 #: tvp-git-helper/tgh-clean-dialog.c:87
 msgid "Force clean."
@@ -677,7 +677,7 @@ msgstr "Izmaiņas"
 
 #: tvp-git-helper/tgh-log-dialog.c:219 tvp-git-helper/tgh-stash-dialog.c:199
 msgid "File"
-msgstr "Fails"
+msgstr "Datne"
 
 #: tvp-git-helper/tgh-log-dialog.c:249 tvp-git-helper/tgh-status-dialog.c:129
 #: tvp-svn-helper/tsh-diff-dialog.c:135 tvp-svn-helper/tsh-log-dialog.c:232
@@ -1300,7 +1300,7 @@ msgstr "Tikai pats"
 #: tvp-svn-helper/tsh-properties-dialog.c:198
 #: tvp-svn-helper/tsh-status-dialog.c:186
 msgid "Immediate files"
-msgstr "Tiešie faili"
+msgstr "Tiešās datnes"
 
 #. Translators: svn recursion selection
 #. * Recursive means the list is full recursive
@@ -1320,7 +1320,7 @@ msgstr "Ņemt vērā izcelsmi"
 
 #: tvp-svn-helper/tsh-diff-dialog.c:197
 msgid "Do not show differences for deleted files"
-msgstr "Nerādīt atšķirības izdzēstajiem failiem"
+msgstr "Nerādīt atšķirības izdzēstajām datnēm"
 
 #: tvp-svn-helper/tsh-diff-dialog.c:203
 msgid "Show copies as additions"
@@ -1336,7 +1336,7 @@ msgstr "_Sertifikāts:"
 
 #: tvp-svn-helper/tsh-file-dialog.c:57
 msgid "Select a file"
-msgstr "Izvēlieties failu"
+msgstr "Izvēlieties datni"
 
 #: tvp-svn-helper/tsh-file-dialog.c:65 tvp-svn-helper/tsh-login-dialog.c:78
 #: tvp-svn-helper/tsh-trust-dialog.c:70
@@ -1449,15 +1449,15 @@ msgstr "Repozitorija īpašību stāvoklis"
 
 #: tvp-svn-helper/tsh-status-dialog.c:220
 msgid "Show Unmodified Files"
-msgstr "Rādīt nemainītos failus"
+msgstr "Rādīt nemainītās datnes"
 
 #: tvp-svn-helper/tsh-status-dialog.c:225
 msgid "Show Unversioned Files"
-msgstr "Rādīt neversionētos failus"
+msgstr "Rādīt neversionētās datnes"
 
 #: tvp-svn-helper/tsh-status-dialog.c:230
 msgid "Show Ignored Files"
-msgstr "Rādīt ignorētos failus"
+msgstr "Rādīt ignorētās datnes"
 
 #: tvp-svn-helper/tsh-status-dialog.c:235
 msgid "Hide Externals"
