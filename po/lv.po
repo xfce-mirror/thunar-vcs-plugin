@@ -234,7 +234,7 @@ msgstr "Importēt"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:311
 msgid "Commit an unversioned file or tree into the repository"
-msgstr "Iesniegt repozitorijā neversionētu datņu vai koku"
+msgstr "Iesniegt repozitorijā neversionētu datni vai koku"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:326 tvp-svn-helper/main.c:297
 #: tvp-svn-helper/tsh-lock.c:134 tvp-svn-helper/tsh-lock-dialog.c:66
