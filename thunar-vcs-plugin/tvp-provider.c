@@ -421,7 +421,7 @@ tvp_provider_get_file_menu_items (ThunarxMenuProvider *menu_provider,
   }
 
   /* append the svn submenu item */
-  item = tvp_svn_action_new ("Tvp::svn", _("SVN"), files, window, FALSE, parent_wc, directory_is_wc, directory_is_not_wc, file_is_vc, file_is_not_vc);
+  item = tvp_svn_action_new ("Tvp_svn", _("SVN"), files, window, FALSE, parent_wc, directory_is_wc, directory_is_not_wc, file_is_vc, file_is_not_vc);
   g_signal_connect(item, "new-process", G_CALLBACK(tvp_new_process), menu_provider);
   items = g_list_append (items, item);
 #endif
@@ -452,7 +452,7 @@ tvp_provider_get_file_menu_items (ThunarxMenuProvider *menu_provider,
   }
 
   /* append the git submenu item */
-  item = tvp_git_action_new ("Tvp::git", _("GIT"), files, window, FALSE, directory, file);
+  item = tvp_git_action_new ("Tvp_git", _("GIT"), files, window, FALSE, directory, file);
   g_signal_connect(item, "new-process", G_CALLBACK(tvp_new_process), menu_provider);
   items = g_list_append (items, item);
 #endif
@@ -487,14 +487,14 @@ tvp_provider_get_folder_menu_items (ThunarxMenuProvider *menu_provider,
 
 #ifdef HAVE_SUBVERSION
   /* Lets see if we are dealing with a working copy */
-  item = tvp_svn_action_new ("Tvp::svn", _("SVN"), files, window, TRUE, tvp_is_working_copy (folder), FALSE, FALSE, FALSE, FALSE);
+  item = tvp_svn_action_new ("Tvp_svn", _("SVN"), files, window, TRUE, tvp_is_working_copy (folder), FALSE, FALSE, FALSE, FALSE);
   g_signal_connect(item, "new-process", G_CALLBACK(tvp_new_process), menu_provider);
   /* append the svn submenu item */
   items = g_list_append (items, item);
 #endif
 
 #ifdef HAVE_GIT
-  item = tvp_git_action_new ("Tvp::git-folder", _("GIT"), files, window, TRUE, TRUE, FALSE);
+  item = tvp_git_action_new ("Tvp_git-folder", _("GIT"), files, window, TRUE, TRUE, FALSE);
   g_signal_connect(item, "new-process", G_CALLBACK(tvp_new_process), menu_provider);
   /* append the git submenu item */
   items = g_list_append (items, item);
@@ -601,4 +601,3 @@ tvp_new_process (ThunarxMenuItem *item, const GPid *pid, const gchar *path, TvpP
   watch->watch_id = g_child_watch_add_full (G_PRIORITY_LOW, *pid, tvp_child_watch, watch, (GDestroyNotify)tvp_child_watch_free);
   tvp_provider->child_watch = watch;
 }
-
