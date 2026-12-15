@@ -216,35 +216,35 @@ tvp_git_action_create_menu_item (ThunarxMenuItem *item)
     menu = thunarx_menu_new ();
     thunarx_menu_item_set_menu (item, menu);
 
-    add_subaction (item, menu, "tvp::git::add", _("Add"), _("Add file contents to the index"), "list-add", "--add");
+    add_subaction (item, menu, "tvp_git_add", _("Add"), _("Add file contents to the index"), "list-add", "--add");
     /* unimplemented: add_subaction(item, menu, "tvp::git::bisect", _("Bisect"), _("Bisect"), NULL, _("Bisect"));*/
     if (tvp_action->property.is_file)
-        add_subaction (item, menu, "tvp::git::blame", _("Blame"), _("Show what revision and author last modified each line of a file"), "gtk-index", "--blame");
+        add_subaction (item, menu, "tvp_git_blame", _("Blame"), _("Show what revision and author last modified each line of a file"), "gtk-index", "--blame");
     if (tvp_action->property.is_parent)
-        add_subaction (item, menu, "tvp::git::branch", _("Branch"), _("List, create or switch branches"), "media-playlist-shuffle", "--branch");
+        add_subaction (item, menu, "tvp_git_branch", _("Branch"), _("List, create or switch branches"), "media-playlist-shuffle", "--branch");
     /* unimplemented: add_subaction(item, menu, "tvp::git::checkout", _("Checkout"), _("Checkout"), "gtk-connect", _("Checkout"));*/
-    add_subaction (item, menu, "tvp::git::clean", _("Clean"), _("Remove untracked files from the working tree"), "edit-clear", "--clean");
+    add_subaction (item, menu, "tvp_git_clean", _("Clean"), _("Remove untracked files from the working tree"), "edit-clear", "--clean");
     if (tvp_action->property.is_parent)
-        add_subaction (item, menu, "tvp::git::clone", _("Clone"), _("Clone a repository into a new directory"), "edit-copy", "--clone");
+        add_subaction (item, menu, "tvp_git_clone", _("Clone"), _("Clone a repository into a new directory"), "edit-copy", "--clone");
     /* unimplemented: add_subaction(item, menu, "tvp::git::commit", _("Commit"), _("Commit"), "gtk-apply", _("Commit"));*/
     /* unimplemented: add_subaction(item, menu, "tvp::git::diff", _("Diff"), _("Diff"), "edit-find-replace", _("Diff"));*/
     /* unimplemented: add_subaction(item, menu, "tvp::git::fetch", _("Fetch"), _("Fetch"), NULL, _("Fetch"));*/
     /* unimplemented: add_subaction(item, menu, "tvp::git::grep", _("Grep"), _("Grep"), NULL, _("Grep"));*/
     /* unimplemented: add_subaction(item, menu, "tvp::git::init", _("Init"), _("Init"), NULL, _("Init"));*/
-    add_subaction (item, menu, "tvp::git::log", _("Log"), _("Show commit logs"), "gtk-index", "--log");
+    add_subaction (item, menu, "tvp_git_log", _("Log"), _("Show commit logs"), "gtk-index", "--log");
     /* unimplemented: add_subaction(item, menu, "tvp::git::merge", _("Merge"), _("Merge"), NULL, _("Merge"));*/
     if (!tvp_action->property.is_parent)
-        add_subaction (item, menu, "tvp::git::move", _("Move"), _("Move or rename a file, a directory, or a symlink"), "gtk-dnd-multiple", "--move");
+        add_subaction (item, menu, "tvp_git_move", _("Move"), _("Move or rename a file, a directory, or a symlink"), "gtk-dnd-multiple", "--move");
     /* unimplemented: add_subaction(item, menu, "tvp::git::pull", _("Pull"), _("Pull"), NULL, _("Pull"));*/
     /* unimplemented: add_subaction(item, menu, "tvp::git::push", _("Push"), _("Push"), NULL, _("Push"));*/
     /* unimplemented: add_subaction(item, menu, "tvp::git::rebase", _("Rebase"), _("Rebase"), NULL, _("Rebase"));*/
-    add_subaction (item, menu, "tvp::git::reset", _("Reset"), _("Reset current HEAD to the specified state"), "edit-undo", "--reset");
+    add_subaction (item, menu, "tvp_git_reset", _("Reset"), _("Reset current HEAD to the specified state"), "edit-undo", "--reset");
     /* unimplemented: add_subaction(item, menu, "tvp::git::remove", _("Remove"), _("Remove"), "edit-delete", _("Remove"));*/
     /* unimplemented: add_subaction(item, menu, "tvp::git::show", _("Show"), _("Show"), NULL, _("Show"));*/
     if (tvp_action->property.is_parent)
-        add_subaction (item, menu, "tvp::git::stash", _("Stash"), _("Stash the changes in a dirty working directory away"), "document-save", "--stash");
+        add_subaction (item, menu, "tvp_git_stash", _("Stash"), _("Stash the changes in a dirty working directory away"), "document-save", "--stash");
     if (tvp_action->property.is_parent)
-        add_subaction (item, menu, "tvp::git::status", _("Status"), _("Show the working tree status"), "dialog-information", "--status");
+        add_subaction (item, menu, "tvp_git_status", _("Status"), _("Show the working tree status"), "dialog-information", "--status");
     /* unimplemented: add_subaction(item, menu, "tvp::git::tag", _("Tag"), _("Tag"), NULL, _("Tag"));*/
 
     g_object_unref (menu);
@@ -405,4 +405,3 @@ tsh_cclosure_marshal_VOID__POINTER_STRING (GClosure     *closure,
             g_value_get_string (param_values + 2),
             data2);
 }
-
