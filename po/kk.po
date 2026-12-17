@@ -46,11 +46,11 @@ msgstr "Файлдың әрбір жолын соңғы рет қай ревиз
 #: tvp-git-helper/tgh-branch-dialog.c:136
 #: tvp-git-helper/tgh-stash-dialog.c:162
 msgid "Branch"
-msgstr "Бұтақ жасау"
+msgstr "Тармақ"
 
 #: thunar-vcs-plugin/tvp-git-action.c:224
 msgid "List, create or switch branches"
-msgstr "Бұтақтарды тізімдеу, жасау немесе ауыстыру"
+msgstr "Тармақтарды тізімдеу, жасау немесе басқа тармаққа ауысу"
 
 #. unimplemented: add_subaction(item, menu, "tvp::git::checkout",
 #. _("Checkout"), _("Checkout"), "gtk-connect", _("Checkout"));
@@ -113,20 +113,20 @@ msgstr "Файлды, буманы немесе символдық сілтем�
 #: thunar-vcs-plugin/tvp-git-action.c:241 tvp-git-helper/main.c:177
 #: tvp-git-helper/tgh-reset.c:137
 msgid "Reset"
-msgstr "Тастау"
+msgstr "Бастапқы күйге келтіру"
 
 #: thunar-vcs-plugin/tvp-git-action.c:241
 msgid "Reset current HEAD to the specified state"
-msgstr "Ағымдағы HEAD-ты көрсетілген күйге тастау"
+msgstr "Ағымдағы HEAD сілтемесін көрсетілген күйге қайтару"
 
 #: thunar-vcs-plugin/tvp-git-action.c:245 tvp-git-helper/main.c:181
 #: tvp-git-helper/tgh-stash-dialog.c:242
 msgid "Stash"
-msgstr "Жинақтау"
+msgstr "Уақытша сақтау"
 
 #: thunar-vcs-plugin/tvp-git-action.c:245
 msgid "Stash the changes in a dirty working directory away"
-msgstr "Өзгертілген жұмыс бумасындағы өзгерістерді уақытша сақтау"
+msgstr "Жұмыс бумасындағы өзгерістерді уақытша сақтап қою"
 
 #: thunar-vcs-plugin/tvp-git-action.c:247
 #: thunar-vcs-plugin/tvp-svn-action.c:383 tvp-git-helper/main.c:185
@@ -135,12 +135,12 @@ msgstr "Өзгертілген жұмыс бумасындағы өзгеріс�
 #: tvp-svn-helper/tsh-file-selection-dialog.c:145
 #: tvp-svn-helper/tsh-status-dialog.c:248
 msgid "Status"
-msgstr "Күй"
+msgstr "Қалып-күй"
 
 #: thunar-vcs-plugin/tvp-git-action.c:247
 #: thunar-vcs-plugin/tvp-svn-action.c:383
 msgid "Show the working tree status"
-msgstr "Жұмыс ағашының күйін көрсету"
+msgstr "Жұмыс ағашының қалып-күйін көрсету"
 
 #: thunar-vcs-plugin/tvp-git-action.c:257
 #, c-format
@@ -260,30 +260,30 @@ msgstr "Бір немесе бірнеше элементтің қасиетін
 #: thunar-vcs-plugin/tvp-svn-action.c:362 tvp-svn-helper/main.c:317
 #: tvp-svn-helper/tsh-relocate.c:134 tvp-svn-helper/tsh-relocate-dialog.c:183
 msgid "Relocate"
-msgstr "Орнын ауыстыру"
+msgstr "Қайта орналастыру"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:362
 msgid "Relocate the working copy to point to a different repository root URL"
-msgstr "Жұмыс көшірмесін басқа репозиторийдің түбірлік URL адресіне бағыттау үшін орнын ауыстыру"
+msgstr "Жұмыс көшірмесін репозиторийдің басқа түбірлік URL адресіне бағыттау"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:368 tvp-svn-helper/main.c:313
 #: tvp-svn-helper/tsh-common.c:578 tvp-svn-helper/tsh-resolved.c:121
 #: tvp-svn-helper/tsh-resolved.c:134
 msgid "Resolved"
-msgstr "Шешілген"
+msgstr "Шешілді деп белгілеу"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:368
 msgid "Remove \"conflicted\" state on working copy files or directories"
-msgstr "Жұмыс көшірмесі файлдарының немесе бумаларының \"қақтығыс\" күйін өшіру"
+msgstr "Жұмыс көшірмесіндегі файлдар мен бумалардың «Қайшылық бар» қалып-күйін алып тастау"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:378 tvp-svn-helper/main.c:321
 #: tvp-svn-helper/tsh-revert.c:124 tvp-svn-helper/tsh-revert.c:137
 msgid "Revert"
-msgstr "Қайтару"
+msgstr "Кері қайтару"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:378
 msgid "Undo all local edits"
-msgstr "Барлық жергілікті түзетулерден бас тарту"
+msgstr "Барлық жергілікті өзгерісті болдырмау"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:388 tvp-svn-helper/main.c:329
 #: tvp-svn-helper/tsh-switch.c:121 tvp-svn-helper/tsh-switch.c:134
@@ -297,11 +297,11 @@ msgstr "Жұмыс көшірмесін басқа URL адресіне жаңа
 #: thunar-vcs-plugin/tvp-svn-action.c:393 tvp-svn-helper/main.c:333
 #: tvp-svn-helper/tsh-unlock.c:115
 msgid "Unlock"
-msgstr "Құлыпты ашу"
+msgstr "Құлпын ашу"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:393
 msgid "Unlock working copy paths"
-msgstr "Жұмыс көшірмесінің жолдарын құлыптан шығару"
+msgstr "Жұмыс көшірмесіндегі жолдардың құлпын ашу"
 
 #: thunar-vcs-plugin/tvp-svn-action.c:398 tvp-svn-helper/main.c:337
 #: tvp-svn-helper/tsh-update.c:121
@@ -394,14 +394,14 @@ msgstr "Файлдар"
 #: tvp-svn-helper/tsh-properties-dialog.c:207
 #: tvp-svn-helper/tsh-status-dialog.c:195
 msgid "Immediates"
-msgstr "Тікелей ішіндегілер"
+msgstr "Тікелей еншілес нысандар"
 
 #. Translators: svn recursion depth infotmation
 #. * Infinity depth means this file/direcotry is checked out with full
 #. recursion
 #: thunar-vcs-plugin/tvp-svn-property-page.c:359
 msgid "Infinity"
-msgstr "Шексіздік"
+msgstr "Шектеусіз"
 
 #: tvp-git-helper/main.c:76 tvp-svn-helper/main.c:104
 msgid "Print version information"
@@ -413,7 +413,7 @@ msgstr "Қосу әрекетін орындау"
 
 #: tvp-git-helper/main.c:89 tvp-svn-helper/main.c:117
 msgid "Execute blame action"
-msgstr "Авторлықты анықтау әрекетін орындау"
+msgstr "Авторларды анықтау әрекетін орындау"
 
 #: tvp-git-helper/main.c:95
 msgid "Execute branch action"
@@ -437,15 +437,15 @@ msgstr "Жылжыту әрекетін орындау"
 
 #: tvp-git-helper/main.c:125
 msgid "Execute reset action"
-msgstr "Тастау әрекетін орындау"
+msgstr "Бастапқы күйге келтіру операциясын орындау"
 
 #: tvp-git-helper/main.c:131
 msgid "Execute stash action"
-msgstr "Жинақтау әрекетін орындау"
+msgstr "Өзгерістерді уақытша сақтау әрекетін орындау"
 
 #: tvp-git-helper/main.c:137 tvp-svn-helper/main.c:219
 msgid "Execute status action"
-msgstr "Күй әрекетін орындау"
+msgstr "Қалып-күйді тексеру әрекетін орындау"
 
 #: tvp-git-helper/main.c:149 tvp-svn-helper/main.c:253
 msgid "Add Related Options:"
@@ -453,7 +453,7 @@ msgstr "Қосуға қатысты опциялар:"
 
 #: tvp-git-helper/main.c:153 tvp-svn-helper/main.c:257
 msgid "Blame Related Options:"
-msgstr "Авторлықты анықтауға қатысты опциялар:"
+msgstr "Авторларды анықтау опциялары:"
 
 #: tvp-git-helper/main.c:157
 msgid "Branch Related Options:"
@@ -477,15 +477,15 @@ msgstr "Жылжытуға қатысты опциялар:"
 
 #: tvp-git-helper/main.c:177
 msgid "Reset Related Options:"
-msgstr "Тастауға қатысты опциялар:"
+msgstr "Бастапқы күйге келтіру опциялары:"
 
 #: tvp-git-helper/main.c:181
 msgid "Stash Related Options:"
-msgstr "Жинақтауға қатысты опциялар:"
+msgstr "Уақытша сақтау параметрлері:"
 
 #: tvp-git-helper/main.c:185 tvp-svn-helper/main.c:325
 msgid "Status Related Options:"
-msgstr "Күйге қатысты опциялар:"
+msgstr "Қалып-күйді тексеру опциялары:"
 
 #: tvp-git-helper/tgh-blame-dialog.c:86 tvp-svn-helper/tsh-blame-dialog.c:89
 msgid "Line"
@@ -577,7 +577,7 @@ msgstr "Бумаларды өшіру."
 
 #: tvp-git-helper/tgh-clean-dialog.c:63
 msgid "Exclude ignored files"
-msgstr "Еленбейтін файлдарды тыс қалдыру"
+msgstr "Еленбейтін файлдарды қоспау"
 
 #: tvp-git-helper/tgh-clean-dialog.c:71
 msgid "Include ignored files"
@@ -650,20 +650,20 @@ msgstr "Жол"
 #: tvp-svn-helper/tsh-log-message-dialog.c:87
 #: tvp-svn-helper/tsh-status-dialog.c:119
 msgid "State"
-msgstr "Күй"
+msgstr "Қалып-күй"
 
 #: tvp-git-helper/tgh-file-selection-dialog.c:109
 #: tvp-svn-helper/tsh-file-selection-dialog.c:138
 msgid "Select/Unselect all"
-msgstr "Барлығын таңдау/таңдаудан бас тарту"
+msgstr "Барлығын таңдау немесе таңдауды алып тастау"
 
 #: tvp-git-helper/tgh-log-dialog.c:142
 msgid "AuthorDate"
-msgstr "АвторКүні"
+msgstr "Автордың өзгеріс енгізген күні"
 
 #: tvp-git-helper/tgh-log-dialog.c:155
 msgid "CommitDate"
-msgstr "КоммитКүні"
+msgstr "Коммит күні"
 
 #: tvp-git-helper/tgh-log-dialog.c:162 tvp-svn-helper/tsh-log-dialog.c:142
 msgid "Message"
@@ -706,11 +706,11 @@ msgstr "Хабарлау"
 
 #: tvp-git-helper/tgh-reset.c:56
 msgid "Reset finished"
-msgstr "Тастау аяқталды"
+msgstr "Бастапқы күйге келтіру аяқталды"
 
 #: tvp-git-helper/tgh-reset.c:150
 msgid "Reset..."
-msgstr "Тастау..."
+msgstr "Бастапқы күйге келтірілуде..."
 
 #: tvp-git-helper/tgh-stash-dialog.c:168
 msgid "Description"
@@ -722,7 +722,7 @@ msgstr "_Сақтау"
 
 #: tvp-git-helper/tgh-stash-dialog.c:222
 msgid "_Apply"
-msgstr "Іске _асыру"
+msgstr "Қ_олдану"
 
 #: tvp-git-helper/tgh-stash-dialog.c:232
 msgid "_Delete"
@@ -734,16 +734,16 @@ msgstr "Т_азалау"
 
 #: tvp-git-helper/tgh-stash-dialog.c:378
 msgid "Stash description:"
-msgstr "Жинақтау сипаттамасы:"
+msgstr "Уақытша сақталатын өзгерістердің сипаттамасы:"
 
 #: tvp-git-helper/tgh-stash-dialog.c:516
 #, c-format
 msgid "Are you sure you want to drop %s?"
-msgstr "%s тастауды шынымен қалайсыз ба?"
+msgstr "Уақытша сақталған %s жазбасын өшіру керек пе?"
 
 #: tvp-git-helper/tgh-stash-dialog.c:544
 msgid "Are you sure you want to clear all stash?"
-msgstr "Барлық жинақтауды тазалауды шынымен қалайсыз ба?"
+msgstr "Уақытша сақталған өзгерістердің бәрін өшіру керек пе?"
 
 #: tvp-git-helper/tgh-transfer-dialog.c:62
 #: tvp-svn-helper/tsh-transfer-dialog.c:78
@@ -788,7 +788,7 @@ msgstr "Тазалау әрекетін орындау"
 
 #: tvp-svn-helper/main.c:141
 msgid "Execute commit action"
-msgstr "Бекіту әрекетін орындау"
+msgstr "Коммит жасау әрекетін орындау"
 
 #: tvp-svn-helper/main.c:147
 msgid "Execute copy action"
@@ -828,7 +828,7 @@ msgstr "Қайта орналастыру әрекетін орындау"
 
 #: tvp-svn-helper/main.c:213
 msgid "Execute revert action"
-msgstr "Қайтару әрекетін орындау"
+msgstr "Кері қайтару әрекетін орындау"
 
 #: tvp-svn-helper/main.c:225
 msgid "Execute switch action"
@@ -836,7 +836,7 @@ msgstr "Ауысу әрекетін орындау"
 
 #: tvp-svn-helper/main.c:231
 msgid "Execute unlock action"
-msgstr "Құлыптаудан босату әрекетін орындау"
+msgstr "Құлпын ашу әрекетін орындау"
 
 #: tvp-svn-helper/main.c:237
 msgid "Execute update action"
@@ -856,7 +856,7 @@ msgstr "Тазартуға қатысты опциялар:"
 
 #: tvp-svn-helper/main.c:273
 msgid "Commit Related Options:"
-msgstr "Жіберуге қатысты опциялар:"
+msgstr "Коммит параметрлері:"
 
 #: tvp-svn-helper/main.c:277
 msgid "Copy Related Options:"
@@ -880,7 +880,7 @@ msgstr "Импортқа қатысты опциялар:"
 
 #: tvp-svn-helper/main.c:297
 msgid "Lock Related Options:"
-msgstr "Бұғаттауға қатысты опциялар:"
+msgstr "Құлыптау параметрлері:"
 
 #: tvp-svn-helper/main.c:309
 msgid "Properties Related Options:"
@@ -892,15 +892,15 @@ msgstr "Қасиеттер"
 
 #: tvp-svn-helper/main.c:313
 msgid "Resolved Related Options:"
-msgstr "Шешілгендерге қатысты опциялар:"
+msgstr "Қайшылықты шешу опциялары:"
 
 #: tvp-svn-helper/main.c:317
 msgid "Relocate Related Options:"
-msgstr "Орнын ауыстыруға қатысты опциялар:"
+msgstr "Қайта орналастыру опциялары:"
 
 #: tvp-svn-helper/main.c:321
 msgid "Revert Related Options:"
-msgstr "Болдырмауға қатысты опциялар:"
+msgstr "Кері қайтару опциялары:"
 
 #: tvp-svn-helper/main.c:329
 msgid "Switch Related Options:"
@@ -908,7 +908,7 @@ msgstr "Ауысуға қатысты опциялар:"
 
 #: tvp-svn-helper/main.c:333
 msgid "Unlock Related Options:"
-msgstr "Бұғаттаудан босатуға қатысты опциялар:"
+msgstr "Құлыпты ашу опциялары:"
 
 #: tvp-svn-helper/main.c:337
 msgid "Update Related Options:"
@@ -916,16 +916,16 @@ msgstr "Жаңартуға қатысты опциялар:"
 
 #: tvp-svn-helper/main.c:382
 msgid "Not enough arguments provided"
-msgstr "Жеткілікті аргументтер көрсетілмеген"
+msgstr "Аргументтер жеткіліксіз"
 
 #: tvp-svn-helper/tsh-blame.c:86
 msgid "Blame failed"
-msgstr "Авторлықты анықтау сәтсіз аяқталды"
+msgstr "Авторларды анықтау сәтсіз аяқталды"
 
 #: tvp-svn-helper/tsh-cleanup.c:53
 #, c-format
 msgid "'%s' is not a local path"
-msgstr "'%s' жергілікті жол емес"
+msgstr "«%s» жергілікті жол емес"
 
 #: tvp-svn-helper/tsh-cleanup.c:89
 msgid "Cleanup failed"
@@ -937,7 +937,7 @@ msgstr "Тазарту аяқталды"
 
 #: tvp-svn-helper/tsh-cleanup.c:128
 msgid "Cleaning up..."
-msgstr "Тазартуда..."
+msgstr "Тазартылуда..."
 
 #: tvp-svn-helper/tsh-commit.c:238 tvp-svn-helper/tsh-common.c:868
 #: tvp-svn-helper/tsh-common.c:1183 tvp-svn-helper/tsh-copy.c:113
@@ -949,7 +949,7 @@ msgstr "Ревизия: %ld"
 
 #: tvp-svn-helper/tsh-commit.c:243
 msgid "Nothing to do"
-msgstr "Істейтін әрекет жоқ"
+msgstr "Орындалатын әрекет жоқ"
 
 #: tvp-svn-helper/tsh-commit.c:254 tvp-svn-helper/tsh-common.c:583
 #: tvp-svn-helper/tsh-common.c:585 tvp-svn-helper/tsh-common.c:1193
@@ -989,11 +989,11 @@ msgstr "Қалпына келтірілді"
 
 #: tvp-svn-helper/tsh-common.c:576
 msgid "Reverted"
-msgstr "Болдырылмады"
+msgstr "Өзгерістер кері қайтарылды"
 
 #: tvp-svn-helper/tsh-common.c:577
 msgid "Revert failed"
-msgstr "Болдырмау сәтсіз аяқталды"
+msgstr "Өзгерістерді кері қайтару сәтсіз аяқталды"
 
 #: tvp-svn-helper/tsh-common.c:579
 msgid "Skipped"
@@ -1028,7 +1028,7 @@ msgstr "Құлыпталған"
 
 #: tvp-svn-helper/tsh-common.c:594 tvp-svn-helper/tsh-common.c:950
 msgid "Unlocked"
-msgstr "Құлыптаудан босатылды"
+msgstr "Құлпы ашылды"
 
 #: tvp-svn-helper/tsh-common.c:595
 msgid "Lock failed"
@@ -1036,11 +1036,11 @@ msgstr "Құлыптау сәтсіз аяқталды"
 
 #: tvp-svn-helper/tsh-common.c:596
 msgid "Unlock failed"
-msgstr "Құлыптаудан босату сәтсіз аяқталды"
+msgstr "Құлпын ашу сәтсіз аяқталды"
 
 #: tvp-svn-helper/tsh-common.c:597
 msgid "Exists"
-msgstr "Бар болып тұр"
+msgstr "Бар"
 
 #: tvp-svn-helper/tsh-common.c:598
 msgid "Changelist set"
@@ -1056,11 +1056,11 @@ msgstr "Өзгерістер тізімі жылжытылды"
 
 #: tvp-svn-helper/tsh-common.c:601
 msgid "Merge begin"
-msgstr "Біріктіру басы"
+msgstr "Біріктіру басталды"
 
 #: tvp-svn-helper/tsh-common.c:602
 msgid "Foreign merge begin"
-msgstr "Сыртқы біріктіру басы"
+msgstr "Сыртқы репозиториймен біріктіру басталды"
 
 #: tvp-svn-helper/tsh-common.c:603
 msgid "Replace"
@@ -1084,11 +1084,11 @@ msgstr "Қасиет жоқ"
 
 #: tvp-svn-helper/tsh-common.c:609
 msgid "Revision property set"
-msgstr "Нұсқа қасиеті орнатылды"
+msgstr "Ревизия қасиеті орнатылды"
 
 #: tvp-svn-helper/tsh-common.c:610
 msgid "Revision property deleted"
-msgstr "Нұсқа қасиеті өшірілді"
+msgstr "Ревизия қасиеті өшірілді"
 
 #: tvp-svn-helper/tsh-common.c:611
 msgid "Merge completed"
@@ -1096,11 +1096,11 @@ msgstr "Біріктіру аяқталды"
 
 #: tvp-svn-helper/tsh-common.c:612
 msgid "Tree conflict"
-msgstr "Ағаш қайшылығы"
+msgstr "Жұмыс ағашындағы қайшылық"
 
 #: tvp-svn-helper/tsh-common.c:613
 msgid "External failed"
-msgstr "Сыртқы нысан қатесі"
+msgstr "Сыртқы нысанды өңдеу сәтсіз аяқталды"
 
 #: tvp-svn-helper/tsh-common.c:616
 msgid "Started"
@@ -1156,15 +1156,15 @@ msgstr "Патч"
 
 #: tvp-svn-helper/tsh-common.c:629
 msgid "Applied hunk"
-msgstr "Бөлік іске асырылды"
+msgstr "Өзгерістер бөлігі қолданылды"
 
 #: tvp-svn-helper/tsh-common.c:630
 msgid "Rejected hunk"
-msgstr "Бөліктен бас тартылды"
+msgstr "Өзгерістер бөлігі қабылданбады"
 
 #: tvp-svn-helper/tsh-common.c:631
 msgid "Hunk already applied"
-msgstr "Бөлік алдын ала іске асырылған"
+msgstr "Өзгерістер бөлігі бұрыннан қолданылған"
 
 #: tvp-svn-helper/tsh-common.c:633
 msgid "Copied replaced"
@@ -1172,7 +1172,7 @@ msgstr "Көшірілген және алмастырылған"
 
 #: tvp-svn-helper/tsh-common.c:634
 msgid "URL redirect"
-msgstr "URL қайта бағыттау"
+msgstr "URL адресін қайта бағыттау"
 
 #: tvp-svn-helper/tsh-common.c:635
 msgid "Path nonexistent"
@@ -1267,11 +1267,11 @@ msgstr "Жергілікті өшіру"
 
 #: tvp-svn-helper/tsh-delete.c:159
 msgid "Delete Message"
-msgstr "Хабарламаны өшіру"
+msgstr "Өшіру туралы хабарлама"
 
 #: tvp-svn-helper/tsh-diff.c:212
 msgid "Diff failed"
-msgstr "Айырмашылықты салыстыру сәтсіз аяқталды"
+msgstr "Айырмашылықтарды анықтау сәтсіз аяқталды"
 
 #. Translators: svn recursion selection
 #. * Self means only this file/direcotry is shown
@@ -1283,7 +1283,7 @@ msgstr "Айырмашылықты салыстыру сәтсіз аяқтал�
 #: tvp-svn-helper/tsh-properties-dialog.c:187
 #: tvp-svn-helper/tsh-status-dialog.c:177
 msgid "Self"
-msgstr "Өздік"
+msgstr "Тек осы нысан"
 
 #. Translators: svn recursion selection
 #. * Immediate files means this file/direcotry and the files it contains are
@@ -1298,7 +1298,7 @@ msgstr "Өздік"
 #: tvp-svn-helper/tsh-properties-dialog.c:198
 #: tvp-svn-helper/tsh-status-dialog.c:186
 msgid "Immediate files"
-msgstr "Тікелей файлдар"
+msgstr "Тікелей еншілес файлдар"
 
 #. Translators: svn recursion selection
 #. * Recursive means the list is full recursive
@@ -1347,15 +1347,15 @@ msgstr "Сертификат"
 
 #: tvp-svn-helper/tsh-import.c:145
 msgid "Import Message"
-msgstr "Хабарламаны импорттау"
+msgstr "Импорттау туралы хабарлама"
 
 #: tvp-svn-helper/tsh-log.c:124
 msgid "Log failed"
-msgstr "Журнал сәтсіз аяқталды"
+msgstr "Журналды алу сәтсіз аяқталды"
 
 #: tvp-svn-helper/tsh-log-dialog.c:210
 msgid "Stop On Copy"
-msgstr "Көшіру кезінде тоқтату"
+msgstr "Көшіру нүктесінде тоқтау"
 
 #: tvp-svn-helper/tsh-log-dialog.c:215
 msgid "Show Merged Revisions"
@@ -1395,7 +1395,7 @@ msgstr "Қасиетті орнату сәтсіз аяқталды"
 
 #: tvp-svn-helper/tsh-properties.c:185
 msgid "Properties failed"
-msgstr "Қасиеттер сәтсіз аяқталды"
+msgstr "Қасиеттерді алу сәтсіз аяқталды"
 
 #: tvp-svn-helper/tsh-properties-dialog.c:126
 msgid "Value"
@@ -1431,19 +1431,19 @@ msgstr "Қай_да:"
 
 #: tvp-svn-helper/tsh-status.c:106
 msgid "Status failed"
-msgstr "Күй сәтсіз аяқталды"
+msgstr "Қалып-күйді анықтау сәтсіз аяқталды"
 
 #: tvp-svn-helper/tsh-status-dialog.c:125
 msgid "Prop state"
-msgstr "Қасиет күйі"
+msgstr "Қасиеттің қалып-күйі"
 
 #: tvp-svn-helper/tsh-status-dialog.c:131
 msgid "Repo state"
-msgstr "Репозиторий күйі"
+msgstr "Репозиторийдің қалып-күйі"
 
 #: tvp-svn-helper/tsh-status-dialog.c:137
 msgid "Repo prop state"
-msgstr "Репозиторий қасиетінің күйі"
+msgstr "Репозиторий қасиетінің қалып-күйі"
 
 #: tvp-svn-helper/tsh-status-dialog.c:220
 msgid "Show Unmodified Files"
@@ -1479,7 +1479,7 @@ msgstr "Сертификат қашықтағы хост атауына сәйк
 
 #: tvp-svn-helper/tsh-trust-dialog.c:64
 msgid "Certificate authority is unknown."
-msgstr "Сертификат орталығы белгісіз."
+msgstr "Сертификаттау орталығы белгісіз."
 
 #: tvp-svn-helper/tsh-trust-dialog.c:67
 msgid "Other failure."
@@ -1487,4 +1487,4 @@ msgstr "Басқа қате."
 
 #: tvp-svn-helper/tsh-trust-dialog.c:74
 msgid "Trust"
-msgstr "Сенім"
+msgstr "Сену"
