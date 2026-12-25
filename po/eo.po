@@ -1,0 +1,1492 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the thunar-plugins.thunar-vcs-plugin package.
+# 
+# Translators:
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Warut Bunprasert <warut.b@disroot.org>, 2026
+msgid ""
+msgstr ""
+"Project-Id-Version: Thunar Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-07-25 00:52+0200\n"
+"PO-Revision-Date: 2013-07-03 18:12+0000\n"
+"Last-Translator: Robin van der Vliet <info@robinvandervliet.com>, 2016\n"
+"Language-Team: Esperanto (http://app.transifex.com/xfce/thunar-plugins/language/eo/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: thunar-vcs-plugin/tvp-git-action.c:219
+#: thunar-vcs-plugin/tvp-svn-action.c:254 tvp-git-helper/main.c:149
+#: tvp-git-helper/tgh-add.c:104 tvp-git-helper/tgh-add.c:117
+#: tvp-svn-helper/main.c:253 tvp-svn-helper/tsh-add.c:137
+#: tvp-svn-helper/tsh-add.c:150
+msgid "Add"
+msgstr "Aldoni"
+
+#: thunar-vcs-plugin/tvp-git-action.c:219
+msgid "Add file contents to the index"
+msgstr "Aldoni enhavon de dosiero al la indekso"
+
+#: thunar-vcs-plugin/tvp-git-action.c:222
+#: thunar-vcs-plugin/tvp-svn-action.c:259 tvp-git-helper/main.c:153
+#: tvp-git-helper/tgh-blame-dialog.c:125 tvp-svn-helper/main.c:257
+#: tvp-svn-helper/main.c:261 tvp-svn-helper/tsh-blame-dialog.c:128
+msgid "Blame"
+msgstr "Prinoti"
+
+#: thunar-vcs-plugin/tvp-git-action.c:222
+#: thunar-vcs-plugin/tvp-svn-action.c:259
+msgid "Show what revision and author last modified each line of a file"
+msgstr "Montri, kiu revizio kaj aŭtoro laste modifis ĉiun linion de dosiero"
+
+#: thunar-vcs-plugin/tvp-git-action.c:224 tvp-git-helper/main.c:157
+#: tvp-git-helper/tgh-branch-dialog.c:136
+#: tvp-git-helper/tgh-stash-dialog.c:162
+msgid "Branch"
+msgstr "Branĉo"
+
+#: thunar-vcs-plugin/tvp-git-action.c:224
+msgid "List, create or switch branches"
+msgstr "Listigi, krei aŭ ŝanĝi branĉojn"
+
+#. unimplemented: add_subaction(item, menu, "tvp::git::checkout",
+#. _("Checkout"), _("Checkout"), "gtk-connect", _("Checkout"));
+#: thunar-vcs-plugin/tvp-git-action.c:226 tvp-git-helper/main.c:161
+#: tvp-git-helper/tgh-clean.c:148 tvp-git-helper/tgh-clean-dialog.c:91
+msgid "Clean"
+msgstr "Purigi"
+
+#: thunar-vcs-plugin/tvp-git-action.c:226
+msgid "Remove untracked files from the working tree"
+msgstr "Forigi nesekvatajn dosierojn el la laborarbo"
+
+#: thunar-vcs-plugin/tvp-git-action.c:228 tvp-git-helper/main.c:165
+#: tvp-git-helper/tgh-clone.c:111
+msgid "Clone"
+msgstr "Kloni"
+
+#: thunar-vcs-plugin/tvp-git-action.c:228
+msgid "Clone a repository into a new directory"
+msgstr "Kloni deponejon en novan dosierujon"
+
+#. unimplemented: add_subaction(item, menu, "tvp::git::commit", _("Commit"),
+#. _("Commit"), "gtk-apply", _("Commit"));
+#. unimplemented: add_subaction(item, menu, "tvp::git::diff", _("Diff"),
+#. _("Diff"), "edit-find-replace", _("Diff"));
+#. unimplemented: add_subaction(item, menu, "tvp::git::fetch", _("Fetch"),
+#. _("Fetch"), NULL, _("Fetch"));
+#. unimplemented: add_subaction(item, menu, "tvp::git::grep", _("Grep"),
+#. _("Grep"), NULL, _("Grep"));
+#. unimplemented: add_subaction(item, menu, "tvp::git::init", _("Init"),
+#. _("Init"), NULL, _("Init"));
+#: thunar-vcs-plugin/tvp-git-action.c:234
+#: thunar-vcs-plugin/tvp-svn-action.c:331 tvp-git-helper/main.c:169
+#: tvp-git-helper/tgh-log-dialog.c:240 tvp-svn-helper/main.c:301
+#: tvp-svn-helper/tsh-log-dialog.c:223
+msgid "Log"
+msgstr "Protokolo"
+
+#: thunar-vcs-plugin/tvp-git-action.c:234
+#: thunar-vcs-plugin/tvp-svn-action.c:331
+msgid "Show commit logs"
+msgstr "Montri protokolojn de enmetoj"
+
+#: thunar-vcs-plugin/tvp-git-action.c:237
+#: thunar-vcs-plugin/tvp-svn-action.c:346 tvp-git-helper/main.c:173
+#: tvp-svn-helper/main.c:305 tvp-svn-helper/tsh-move.c:176
+msgid "Move"
+msgstr "Movi"
+
+#: thunar-vcs-plugin/tvp-git-action.c:237
+msgid "Move or rename a file, a directory, or a symlink"
+msgstr "Movi aŭ renomi dosieron, dosierujon aŭ simbolan ligilon"
+
+#. unimplemented: add_subaction(item, menu, "tvp::git::pull", _("Pull"),
+#. _("Pull"), NULL, _("Pull"));
+#. unimplemented: add_subaction(item, menu, "tvp::git::push", _("Push"),
+#. _("Push"), NULL, _("Push"));
+#. unimplemented: add_subaction(item, menu, "tvp::git::rebase", _("Rebase"),
+#. _("Rebase"), NULL, _("Rebase"));
+#: thunar-vcs-plugin/tvp-git-action.c:241 tvp-git-helper/main.c:177
+#: tvp-git-helper/tgh-reset.c:137
+msgid "Reset"
+msgstr "Restarigi"
+
+#: thunar-vcs-plugin/tvp-git-action.c:241
+msgid "Reset current HEAD to the specified state"
+msgstr "Restarigi la nunan HEAD al la specifita stato"
+
+#: thunar-vcs-plugin/tvp-git-action.c:245 tvp-git-helper/main.c:181
+#: tvp-git-helper/tgh-stash-dialog.c:242
+msgid "Stash"
+msgstr "Flankenmeti"
+
+#: thunar-vcs-plugin/tvp-git-action.c:245
+msgid "Stash the changes in a dirty working directory away"
+msgstr "Flankenmeti la ŝanĝojn en ŝanĝita labora dosierujo"
+
+#: thunar-vcs-plugin/tvp-git-action.c:247
+#: thunar-vcs-plugin/tvp-svn-action.c:383 tvp-git-helper/main.c:185
+#: tvp-git-helper/tgh-file-selection-dialog.c:116
+#: tvp-git-helper/tgh-status-dialog.c:120 tvp-svn-helper/main.c:325
+#: tvp-svn-helper/tsh-file-selection-dialog.c:145
+#: tvp-svn-helper/tsh-status-dialog.c:248
+msgid "Status"
+msgstr "Stato"
+
+#: thunar-vcs-plugin/tvp-git-action.c:247
+#: thunar-vcs-plugin/tvp-svn-action.c:383
+msgid "Show the working tree status"
+msgstr "Montri la staton de la laborarbo"
+
+#: thunar-vcs-plugin/tvp-git-action.c:257
+#, c-format
+msgid "Action %s is unimplemented"
+msgstr "La ago %s ne estas realigita"
+
+#. append the svn submenu item
+#. Lets see if we are dealing with a working copy
+#: thunar-vcs-plugin/tvp-provider.c:424 thunar-vcs-plugin/tvp-provider.c:490
+msgid "SVN"
+msgstr "SVN"
+
+#. append the git submenu item
+#: thunar-vcs-plugin/tvp-provider.c:455 thunar-vcs-plugin/tvp-provider.c:497
+msgid "GIT"
+msgstr "GIT"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:254
+msgid "Add files, directories, or symbolic links"
+msgstr "Aldoni dosierojn, dosierujojn aŭ simbolajn ligilojn"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:276 tvp-svn-helper/main.c:265
+#: tvp-svn-helper/tsh-checkout.c:102 tvp-svn-helper/tsh-checkout.c:114
+msgid "Checkout"
+msgstr "Elpreni"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:276
+msgid "Check out a working copy from a repository"
+msgstr "Elpreni laborkopion el deponejo"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:281 tvp-svn-helper/main.c:269
+msgid "Cleanup"
+msgstr "Purigi"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:281
+msgid "Recursively clean up the working copy"
+msgstr "Rekursie purigi la laborkopion"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:286 tvp-git-helper/tgh-log-dialog.c:149
+#: tvp-git-helper/tgh-status-dialog.c:93 tvp-svn-helper/main.c:273
+#: tvp-svn-helper/tsh-commit.c:270 tvp-svn-helper/tsh-commit.c:283
+msgid "Commit"
+msgstr "Enmeti"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:286
+msgid "Send changes from your working copy to the repository"
+msgstr "Sendi ŝanĝojn el via laborkopio al la deponejo"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:291 tvp-svn-helper/main.c:277
+#: tvp-svn-helper/tsh-copy.c:187
+msgid "Copy"
+msgstr "Kopii"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:291
+msgid "Copy a file or directory in a working copy or in the repository"
+msgstr "Kopii dosieron aŭ dosierujon en laborkopio aŭ en la deponejo"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:296 tvp-svn-helper/main.c:281
+#: tvp-svn-helper/tsh-delete.c:141 tvp-svn-helper/tsh-delete.c:154
+msgid "Delete"
+msgstr "Forigi"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:296
+msgid "Delete an item from a working copy or the repository"
+msgstr "Forigi eron el laborkopio aŭ el la deponejo"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:301 tvp-svn-helper/main.c:285
+#: tvp-svn-helper/tsh-diff.c:244 tvp-svn-helper/tsh-diff-dialog.c:125
+msgid "Diff"
+msgstr "Diferencoj"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:301
+msgid "Display the differences between two revisions or paths"
+msgstr "Montri la diferencojn inter du revizioj aŭ vojoj"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:306 tvp-svn-helper/main.c:289
+#: tvp-svn-helper/tsh-export.c:115 tvp-svn-helper/tsh-export.c:133
+msgid "Export"
+msgstr "Eksporti"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:306
+msgid "Export a clean directory tree"
+msgstr "Eksporti puran dosierujan arbon"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:311 tvp-svn-helper/main.c:293
+#: tvp-svn-helper/tsh-import.c:122 tvp-svn-helper/tsh-import.c:140
+msgid "Import"
+msgstr "Importi"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:311
+msgid "Commit an unversioned file or tree into the repository"
+msgstr "Enmeti dosieron aŭ arbon sen versikontrolo en la deponejon"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:326 tvp-svn-helper/main.c:297
+#: tvp-svn-helper/tsh-lock.c:134 tvp-svn-helper/tsh-lock-dialog.c:66
+msgid "Lock"
+msgstr "Ŝlosi"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:326
+msgid ""
+"Lock working copy paths in the repository so that no other user can commit "
+"changes to them"
+msgstr "Ŝlosi vojojn de la laborkopio en la deponejo, por ke neniu alia uzanto povu enmeti ŝanĝojn al ili"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:346
+msgid "Move a file or directory"
+msgstr "Movi dosieron aŭ dosierujon"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:357
+msgid "Edit Properties"
+msgstr "Redakti ecojn"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:357
+msgid "Edit the property of one or more items"
+msgstr "Redakti la econ de unu aŭ pluraj eroj"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:362 tvp-svn-helper/main.c:317
+#: tvp-svn-helper/tsh-relocate.c:134 tvp-svn-helper/tsh-relocate-dialog.c:183
+msgid "Relocate"
+msgstr "Transloki"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:362
+msgid "Relocate the working copy to point to a different repository root URL"
+msgstr "Transloki la laborkopion, por ke ĝi montru al alia radika URL de deponejo"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:368 tvp-svn-helper/main.c:313
+#: tvp-svn-helper/tsh-common.c:578 tvp-svn-helper/tsh-resolved.c:121
+#: tvp-svn-helper/tsh-resolved.c:134
+msgid "Resolved"
+msgstr "Solvita"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:368
+msgid "Remove \"conflicted\" state on working copy files or directories"
+msgstr "Forigi la staton \"konflikta\" de dosieroj aŭ dosierujoj de la laborkopio"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:378 tvp-svn-helper/main.c:321
+#: tvp-svn-helper/tsh-revert.c:124 tvp-svn-helper/tsh-revert.c:137
+msgid "Revert"
+msgstr "Malfari"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:378
+msgid "Undo all local edits"
+msgstr "Malfari ĉiujn lokajn redaktojn"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:388 tvp-svn-helper/main.c:329
+#: tvp-svn-helper/tsh-switch.c:121 tvp-svn-helper/tsh-switch.c:134
+msgid "Switch"
+msgstr "Ŝanĝi"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:388
+msgid "Update working copy to a different URL"
+msgstr "Ĝisdatigi la laborkopion al alia URL"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:393 tvp-svn-helper/main.c:333
+#: tvp-svn-helper/tsh-unlock.c:115
+msgid "Unlock"
+msgstr "Malŝlosi"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:393
+msgid "Unlock working copy paths"
+msgstr "Malŝlosi vojojn de la laborkopio"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:398 tvp-svn-helper/main.c:337
+#: tvp-svn-helper/tsh-update.c:121
+msgid "Update"
+msgstr "Ĝisdatigi"
+
+#: thunar-vcs-plugin/tvp-svn-action.c:398
+msgid "Update your working copy"
+msgstr "Ĝisdatigi vian laborkopion"
+
+#: thunar-vcs-plugin/tvp-svn-property-page.c:113
+msgid "URL:"
+msgstr "URL:"
+
+#: thunar-vcs-plugin/tvp-svn-property-page.c:120
+#: thunar-vcs-plugin/tvp-svn-property-page.c:136
+#: thunar-vcs-plugin/tvp-svn-property-page.c:151
+#: thunar-vcs-plugin/tvp-svn-property-page.c:177
+#: thunar-vcs-plugin/tvp-svn-property-page.c:192
+#: thunar-vcs-plugin/tvp-svn-property-page.c:208
+#: thunar-vcs-plugin/tvp-svn-property-page.c:249
+#: thunar-vcs-plugin/tvp-svn-property-page.c:329
+#: tvp-svn-helper/tsh-common.c:647 tvp-svn-helper/tsh-common.c:738
+#: tvp-svn-helper/tsh-common.c:750 tvp-svn-helper/tsh-common.c:775
+#: tvp-svn-helper/tsh-common.c:792 tvp-svn-helper/tsh-common.c:821
+#: tvp-svn-helper/tsh-common.c:933
+msgid "Unknown"
+msgstr "Nekonata"
+
+#: thunar-vcs-plugin/tvp-svn-property-page.c:129
+msgid "Revision:"
+msgstr "Revizio:"
+
+#: thunar-vcs-plugin/tvp-svn-property-page.c:144
+msgid "Repository:"
+msgstr "Deponejo:"
+
+#: thunar-vcs-plugin/tvp-svn-property-page.c:170
+msgid "Modified revision:"
+msgstr "Revizio de modifo:"
+
+#: thunar-vcs-plugin/tvp-svn-property-page.c:185
+msgid "Modified date:"
+msgstr "Dato de modifo:"
+
+#: thunar-vcs-plugin/tvp-svn-property-page.c:201
+msgid "Author:"
+msgstr "Aŭtoro:"
+
+#: thunar-vcs-plugin/tvp-svn-property-page.c:226
+msgid "Changelist:"
+msgstr "Ŝanĝolisto:"
+
+#. Translators: Depth as in depth of recursion
+#: thunar-vcs-plugin/tvp-svn-property-page.c:242
+msgid "Depth:"
+msgstr "Profundeco:"
+
+#. Translators: svn recursion depth infotmation
+#. * Exclude should not apear client side
+#: thunar-vcs-plugin/tvp-svn-property-page.c:335
+#: tvp-svn-helper/tsh-common.c:636
+msgid "Exclude"
+msgstr "Ekskluzivi"
+
+#. Translators: svn recursion depth infotmation
+#. * Empty depth means only this file/direcotry is checked out
+#: thunar-vcs-plugin/tvp-svn-property-page.c:341
+msgid "Empty"
+msgstr "Malplena"
+
+#. Translators: svn recursion depth infotmation
+#. * Files depth means this file/direcotry and all of it's files are checked
+#. out
+#: thunar-vcs-plugin/tvp-svn-property-page.c:347
+msgid "Files"
+msgstr "Dosieroj"
+
+#. Translators: svn recursion depth infotmation
+#. * Immediates depth means this file/direcotry and all of it's files and
+#. subdirectories are checked out
+#. Translators: svn recursion selection
+#. * Immediates means this file/direcotry and the subdirectories are shown
+#. Translators: svn recursion selection
+#. * Immediates means this file/direcotry and the subdirectories are updated
+#. Translators: svn recursion selection
+#. * Immediates means this file/direcotry and the subdirectories are shown
+#: thunar-vcs-plugin/tvp-svn-property-page.c:353
+#: tvp-svn-helper/tsh-diff-dialog.c:167
+#: tvp-svn-helper/tsh-properties-dialog.c:207
+#: tvp-svn-helper/tsh-status-dialog.c:195
+msgid "Immediates"
+msgstr "Rektaj eroj"
+
+#. Translators: svn recursion depth infotmation
+#. * Infinity depth means this file/direcotry is checked out with full
+#. recursion
+#: thunar-vcs-plugin/tvp-svn-property-page.c:359
+msgid "Infinity"
+msgstr "Senfina"
+
+#: tvp-git-helper/main.c:76 tvp-svn-helper/main.c:104
+msgid "Print version information"
+msgstr "Presi informojn pri versio"
+
+#: tvp-git-helper/main.c:83 tvp-svn-helper/main.c:111
+msgid "Execute add action"
+msgstr "Plenumi la agon \"aldoni\""
+
+#: tvp-git-helper/main.c:89 tvp-svn-helper/main.c:117
+msgid "Execute blame action"
+msgstr "Plenumi la agon \"prinoti\""
+
+#: tvp-git-helper/main.c:95
+msgid "Execute branch action"
+msgstr "Plenumi la agon \"branĉo\""
+
+#: tvp-git-helper/main.c:101
+msgid "Execute clean action"
+msgstr "Plenumi la agon \"purigi\""
+
+#: tvp-git-helper/main.c:107
+msgid "Execute clone action"
+msgstr "Plenumi la agon \"kloni\""
+
+#: tvp-git-helper/main.c:113 tvp-svn-helper/main.c:183
+msgid "Execute log action"
+msgstr "Plenumi la agon \"protokolo\""
+
+#: tvp-git-helper/main.c:119 tvp-svn-helper/main.c:189
+msgid "Execute move action"
+msgstr "Plenumi la agon \"movi\""
+
+#: tvp-git-helper/main.c:125
+msgid "Execute reset action"
+msgstr "Plenumi la agon \"restarigi\""
+
+#: tvp-git-helper/main.c:131
+msgid "Execute stash action"
+msgstr "Plenumi la agon \"flankenmeti\""
+
+#: tvp-git-helper/main.c:137 tvp-svn-helper/main.c:219
+msgid "Execute status action"
+msgstr "Plenumi la agon \"stato\""
+
+#: tvp-git-helper/main.c:149 tvp-svn-helper/main.c:253
+msgid "Add Related Options:"
+msgstr "Opcioj rilataj al \"aldoni\":"
+
+#: tvp-git-helper/main.c:153 tvp-svn-helper/main.c:257
+msgid "Blame Related Options:"
+msgstr "Opcioj rilataj al \"prinoti\":"
+
+#: tvp-git-helper/main.c:157
+msgid "Branch Related Options:"
+msgstr "Opcioj rilataj al \"branĉo\":"
+
+#: tvp-git-helper/main.c:161
+msgid "Clean Related Options:"
+msgstr "Opcioj rilataj al \"purigi\":"
+
+#: tvp-git-helper/main.c:165
+msgid "Clone Related Options:"
+msgstr "Opcioj rilataj al \"kloni\":"
+
+#: tvp-git-helper/main.c:169 tvp-svn-helper/main.c:301
+msgid "Log Related Options:"
+msgstr "Opcioj rilataj al \"protokolo\":"
+
+#: tvp-git-helper/main.c:173 tvp-svn-helper/main.c:305
+msgid "Move Related Options:"
+msgstr "Opcioj rilataj al \"movi\":"
+
+#: tvp-git-helper/main.c:177
+msgid "Reset Related Options:"
+msgstr "Opcioj rilataj al \"restarigi\":"
+
+#: tvp-git-helper/main.c:181
+msgid "Stash Related Options:"
+msgstr "Opcioj rilataj al \"flankenmeti\":"
+
+#: tvp-git-helper/main.c:185 tvp-svn-helper/main.c:325
+msgid "Status Related Options:"
+msgstr "Opcioj rilataj al \"stato\":"
+
+#: tvp-git-helper/tgh-blame-dialog.c:86 tvp-svn-helper/tsh-blame-dialog.c:89
+msgid "Line"
+msgstr "Linio"
+
+#: tvp-git-helper/tgh-blame-dialog.c:92 tvp-git-helper/tgh-log-dialog.c:130
+#: tvp-git-helper/tgh-log-dialog.c:183 tvp-svn-helper/tsh-blame-dialog.c:95
+#: tvp-svn-helper/tsh-log-dialog.c:124
+msgid "Revision"
+msgstr "Revizio"
+
+#: tvp-git-helper/tgh-blame-dialog.c:98 tvp-git-helper/tgh-log-dialog.c:136
+#: tvp-svn-helper/tsh-blame-dialog.c:101 tvp-svn-helper/tsh-log-dialog.c:130
+msgid "Author"
+msgstr "Aŭtoro"
+
+#: tvp-git-helper/tgh-blame-dialog.c:104 tvp-svn-helper/tsh-blame-dialog.c:107
+#: tvp-svn-helper/tsh-log-dialog.c:136
+msgid "Date"
+msgstr "Dato"
+
+#: tvp-git-helper/tgh-blame-dialog.c:127
+#: tvp-git-helper/tgh-branch-dialog.c:138 tvp-git-helper/tgh-log-dialog.c:254
+#: tvp-git-helper/tgh-notify-dialog.c:106
+#: tvp-git-helper/tgh-stash-dialog.c:244
+#: tvp-git-helper/tgh-status-dialog.c:134
+#: tvp-svn-helper/tsh-blame-dialog.c:130 tvp-svn-helper/tsh-diff-dialog.c:127
+#: tvp-svn-helper/tsh-log-dialog.c:237 tvp-svn-helper/tsh-notify-dialog.c:113
+#: tvp-svn-helper/tsh-properties-dialog.c:247
+#: tvp-svn-helper/tsh-status-dialog.c:262
+msgid "_Close"
+msgstr "_Fermi"
+
+#. isdir?GTK_FILE_CHOOSER_ACTION_CREATE_FOLDER:
+#: tvp-git-helper/tgh-blame-dialog.c:130
+#: tvp-git-helper/tgh-branch-dialog.c:141
+#: tvp-git-helper/tgh-branch-dialog.c:245 tvp-git-helper/tgh-clean-dialog.c:94
+#: tvp-git-helper/tgh-file-selection-dialog.c:119
+#: tvp-git-helper/tgh-log-dialog.c:244 tvp-git-helper/tgh-move.c:147
+#: tvp-git-helper/tgh-notify-dialog.c:109
+#: tvp-git-helper/tgh-stash-dialog.c:247 tvp-git-helper/tgh-stash-dialog.c:374
+#: tvp-git-helper/tgh-status-dialog.c:124
+#: tvp-git-helper/tgh-transfer-dialog.c:69
+#: tvp-git-helper/tgh-transfer-dialog.c:105
+#: tvp-svn-helper/tsh-blame-dialog.c:133 tvp-svn-helper/tsh-copy.c:168
+#: tvp-svn-helper/tsh-diff-dialog.c:130 tvp-svn-helper/tsh-file-dialog.c:73
+#: tvp-svn-helper/tsh-file-selection-dialog.c:148
+#: tvp-svn-helper/tsh-lock-dialog.c:69 tvp-svn-helper/tsh-log-dialog.c:227
+#: tvp-svn-helper/tsh-login-dialog.c:86
+#: tvp-svn-helper/tsh-log-message-dialog.c:115 tvp-svn-helper/tsh-move.c:158
+#: tvp-svn-helper/tsh-notify-dialog.c:116
+#: tvp-svn-helper/tsh-properties-dialog.c:250
+#: tvp-svn-helper/tsh-relocate-dialog.c:92
+#: tvp-svn-helper/tsh-relocate-dialog.c:136
+#: tvp-svn-helper/tsh-relocate-dialog.c:186
+#: tvp-svn-helper/tsh-status-dialog.c:252
+#: tvp-svn-helper/tsh-transfer-dialog.c:86
+#: tvp-svn-helper/tsh-transfer-dialog.c:136
+#: tvp-svn-helper/tsh-trust-dialog.c:77
+msgid "_Cancel"
+msgstr "_Nuligi"
+
+#: tvp-git-helper/tgh-branch-dialog.c:105
+msgid "Active"
+msgstr "Aktiva"
+
+#: tvp-git-helper/tgh-branch-dialog.c:111
+#: tvp-git-helper/tgh-stash-dialog.c:156
+#: tvp-svn-helper/tsh-properties-dialog.c:120
+msgid "Name"
+msgstr "Nomo"
+
+#: tvp-git-helper/tgh-branch-dialog.c:126
+msgid "_Jump to"
+msgstr "_Salti al"
+
+#: tvp-git-helper/tgh-branch-dialog.c:131
+#: tvp-git-helper/tgh-branch-dialog.c:245
+msgid "_New"
+msgstr "_Nova"
+
+#: tvp-git-helper/tgh-branch-dialog.c:249
+msgid "Branch name:"
+msgstr "Branĉa nomo:"
+
+#: tvp-git-helper/tgh-clean-dialog.c:51
+msgid "Remove directories."
+msgstr "Forigi dosierujojn."
+
+#: tvp-git-helper/tgh-clean-dialog.c:63
+msgid "Exclude ignored files"
+msgstr "Ekskluzivi ignoratajn dosierojn"
+
+#: tvp-git-helper/tgh-clean-dialog.c:71
+msgid "Include ignored files"
+msgstr "Inkluzivi ignoratajn dosierojn"
+
+#: tvp-git-helper/tgh-clean-dialog.c:77
+msgid "Only ignored files"
+msgstr "Nur ignorataj dosieroj"
+
+#: tvp-git-helper/tgh-clean-dialog.c:87
+msgid "Force clean."
+msgstr "Devigi purigadon."
+
+#: tvp-git-helper/tgh-clean-dialog.c:95
+#: tvp-git-helper/tgh-file-selection-dialog.c:120
+#: tvp-git-helper/tgh-move.c:148 tvp-git-helper/tgh-stash-dialog.c:227
+#: tvp-git-helper/tgh-transfer-dialog.c:70
+#: tvp-git-helper/tgh-transfer-dialog.c:106 tvp-svn-helper/tsh-copy.c:169
+#: tvp-svn-helper/tsh-file-dialog.c:74
+#: tvp-svn-helper/tsh-file-selection-dialog.c:149
+#: tvp-svn-helper/tsh-lock-dialog.c:70 tvp-svn-helper/tsh-login-dialog.c:87
+#: tvp-svn-helper/tsh-log-message-dialog.c:116 tvp-svn-helper/tsh-move.c:159
+#: tvp-svn-helper/tsh-relocate-dialog.c:93
+#: tvp-svn-helper/tsh-relocate-dialog.c:137
+#: tvp-svn-helper/tsh-relocate-dialog.c:187
+#: tvp-svn-helper/tsh-transfer-dialog.c:87
+#: tvp-svn-helper/tsh-transfer-dialog.c:137
+#: tvp-svn-helper/tsh-trust-dialog.c:78
+msgid "_OK"
+msgstr "_Bone"
+
+#: tvp-git-helper/tgh-clone.c:56
+msgid "Clone finished"
+msgstr "Klonado finiĝis"
+
+#: tvp-git-helper/tgh-clone.c:122
+msgid "Cloning..."
+msgstr "Klonas..."
+
+#: tvp-git-helper/tgh-common.c:78 tvp-svn-helper/tsh-add.c:83
+#: tvp-svn-helper/tsh-add.c:109 tvp-svn-helper/tsh-checkout.c:71
+#: tvp-svn-helper/tsh-commit.c:109 tvp-svn-helper/tsh-commit.c:148
+#: tvp-svn-helper/tsh-commit.c:223 tvp-svn-helper/tsh-copy.c:98
+#: tvp-svn-helper/tsh-delete.c:97 tvp-svn-helper/tsh-export.c:76
+#: tvp-svn-helper/tsh-import.c:84 tvp-svn-helper/tsh-lock.c:91
+#: tvp-svn-helper/tsh-move.c:88 tvp-svn-helper/tsh-resolved.c:73
+#: tvp-svn-helper/tsh-resolved.c:93 tvp-svn-helper/tsh-revert.c:95
+#: tvp-svn-helper/tsh-switch.c:75 tvp-svn-helper/tsh-unlock.c:86
+#: tvp-svn-helper/tsh-update.c:92
+msgid "Failed"
+msgstr "Malsukcesis"
+
+#: tvp-git-helper/tgh-common.c:289
+#: tvp-git-helper/tgh-file-selection-dialog.c:241
+msgid "untracked"
+msgstr "nesekvata"
+
+#: tvp-git-helper/tgh-file-selection-dialog.c:88
+#: tvp-git-helper/tgh-notify-dialog.c:89 tvp-git-helper/tgh-status-dialog.c:99
+#: tvp-svn-helper/tsh-file-selection-dialog.c:110
+#: tvp-svn-helper/tsh-log-dialog.c:186
+#: tvp-svn-helper/tsh-log-message-dialog.c:93
+#: tvp-svn-helper/tsh-notify-dialog.c:90
+#: tvp-svn-helper/tsh-status-dialog.c:113
+msgid "Path"
+msgstr "Vojo"
+
+#: tvp-git-helper/tgh-file-selection-dialog.c:94
+#: tvp-git-helper/tgh-status-dialog.c:105
+#: tvp-svn-helper/tsh-log-message-dialog.c:87
+#: tvp-svn-helper/tsh-status-dialog.c:119
+msgid "State"
+msgstr "Stato"
+
+#: tvp-git-helper/tgh-file-selection-dialog.c:109
+#: tvp-svn-helper/tsh-file-selection-dialog.c:138
+msgid "Select/Unselect all"
+msgstr "Elekti/malelekti ĉiujn"
+
+#: tvp-git-helper/tgh-log-dialog.c:142
+msgid "AuthorDate"
+msgstr "Aŭtora dato"
+
+#: tvp-git-helper/tgh-log-dialog.c:155
+msgid "CommitDate"
+msgstr "Enmeta dato"
+
+#: tvp-git-helper/tgh-log-dialog.c:162 tvp-svn-helper/tsh-log-dialog.c:142
+msgid "Message"
+msgstr "Mesaĝo"
+
+#: tvp-git-helper/tgh-log-dialog.c:212 tvp-git-helper/tgh-stash-dialog.c:192
+msgid "Changes"
+msgstr "Ŝanĝoj"
+
+#: tvp-git-helper/tgh-log-dialog.c:219 tvp-git-helper/tgh-stash-dialog.c:199
+msgid "File"
+msgstr "Dosiero"
+
+#: tvp-git-helper/tgh-log-dialog.c:249 tvp-git-helper/tgh-status-dialog.c:129
+#: tvp-svn-helper/tsh-diff-dialog.c:135 tvp-svn-helper/tsh-log-dialog.c:232
+#: tvp-svn-helper/tsh-status-dialog.c:257
+msgid "_Refresh"
+msgstr "_Aktualigi"
+
+#: tvp-git-helper/tgh-move.c:56
+msgid "Move finished"
+msgstr "Movado finiĝis"
+
+#: tvp-git-helper/tgh-move.c:145 tvp-svn-helper/tsh-move.c:156
+msgid "Move To"
+msgstr "Movi al"
+
+#: tvp-git-helper/tgh-move.c:161
+msgid "Move..."
+msgstr "Movas..."
+
+#: tvp-git-helper/tgh-notify-dialog.c:83 tvp-svn-helper/tsh-log-dialog.c:180
+#: tvp-svn-helper/tsh-notify-dialog.c:84
+msgid "Action"
+msgstr "Ago"
+
+#: tvp-git-helper/tgh-notify-dialog.c:104
+msgid "Notify"
+msgstr "Sciigi"
+
+#: tvp-git-helper/tgh-reset.c:56
+msgid "Reset finished"
+msgstr "Restarigo finiĝis"
+
+#: tvp-git-helper/tgh-reset.c:150
+msgid "Reset..."
+msgstr "Restarigas..."
+
+#: tvp-git-helper/tgh-stash-dialog.c:168
+msgid "Description"
+msgstr "Priskribo"
+
+#: tvp-git-helper/tgh-stash-dialog.c:217 tvp-git-helper/tgh-stash-dialog.c:374
+msgid "_Save"
+msgstr "_Konservi"
+
+#: tvp-git-helper/tgh-stash-dialog.c:222
+msgid "_Apply"
+msgstr "_Apliki"
+
+#: tvp-git-helper/tgh-stash-dialog.c:232
+msgid "_Delete"
+msgstr "_Forigi"
+
+#: tvp-git-helper/tgh-stash-dialog.c:237
+msgid "C_lear"
+msgstr "_Viŝi"
+
+#: tvp-git-helper/tgh-stash-dialog.c:378
+msgid "Stash description:"
+msgstr "Priskribo de flankenmetaĵo:"
+
+#: tvp-git-helper/tgh-stash-dialog.c:516
+#, c-format
+msgid "Are you sure you want to drop %s?"
+msgstr "Ĉu vi certas, ke vi volas forigi %s?"
+
+#: tvp-git-helper/tgh-stash-dialog.c:544
+msgid "Are you sure you want to clear all stash?"
+msgstr "Ĉu vi certas, ke vi volas forigi ĉiujn flankenmetaĵojn?"
+
+#: tvp-git-helper/tgh-transfer-dialog.c:62
+#: tvp-svn-helper/tsh-transfer-dialog.c:78
+msgid "_Repository:"
+msgstr "_Deponejo:"
+
+#: tvp-git-helper/tgh-transfer-dialog.c:67
+#: tvp-git-helper/tgh-transfer-dialog.c:94
+#: tvp-svn-helper/tsh-relocate-dialog.c:90
+#: tvp-svn-helper/tsh-relocate-dialog.c:96
+#: tvp-svn-helper/tsh-relocate-dialog.c:134
+#: tvp-svn-helper/tsh-relocate-dialog.c:140
+#: tvp-svn-helper/tsh-relocate-dialog.c:175
+#: tvp-svn-helper/tsh-transfer-dialog.c:84
+#: tvp-svn-helper/tsh-transfer-dialog.c:90
+#: tvp-svn-helper/tsh-transfer-dialog.c:125
+msgid "Select a folder"
+msgstr "Elektu dosierujon"
+
+#: tvp-git-helper/tgh-transfer-dialog.c:91
+#: tvp-svn-helper/tsh-relocate-dialog.c:172
+#: tvp-svn-helper/tsh-transfer-dialog.c:122
+msgid "_Directory:"
+msgstr "_Dosierujo:"
+
+#: tvp-git-helper/tgh-transfer-dialog.c:102
+#: tvp-svn-helper/tsh-transfer-dialog.c:133
+msgid "Transfer"
+msgstr "Transigo"
+
+#: tvp-svn-helper/main.c:123
+msgid "Execute changelist action"
+msgstr "Plenumi la agon \"ŝanĝolisto\""
+
+#: tvp-svn-helper/main.c:129
+msgid "Execute checkout action"
+msgstr "Plenumi la agon \"elpreni\""
+
+#: tvp-svn-helper/main.c:135
+msgid "Execute cleanup action"
+msgstr "Plenumi la agon \"purigi\""
+
+#: tvp-svn-helper/main.c:141
+msgid "Execute commit action"
+msgstr "Plenumi la agon \"enmeti\""
+
+#: tvp-svn-helper/main.c:147
+msgid "Execute copy action"
+msgstr "Plenumi la agon \"kopii\""
+
+#: tvp-svn-helper/main.c:153
+msgid "Execute delete action"
+msgstr "Plenumi la agon \"forigi\""
+
+#: tvp-svn-helper/main.c:159
+msgid "Execute diff action"
+msgstr "Plenumi la agon \"diferencoj\""
+
+#: tvp-svn-helper/main.c:165
+msgid "Execute export action"
+msgstr "Plenumi la agon \"eksporti\""
+
+#: tvp-svn-helper/main.c:171
+msgid "Execute import action"
+msgstr "Plenumi la agon \"importi\""
+
+#: tvp-svn-helper/main.c:177
+msgid "Execute lock action"
+msgstr "Plenumi la agon \"ŝlosi\""
+
+#: tvp-svn-helper/main.c:195
+msgid "Execute properties action"
+msgstr "Plenumi la agon \"ecoj\""
+
+#: tvp-svn-helper/main.c:201
+msgid "Execute resolved action"
+msgstr "Plenumi la agon \"solvita\""
+
+#: tvp-svn-helper/main.c:207
+msgid "Execute relocate action"
+msgstr "Plenumi la agon \"transloki\""
+
+#: tvp-svn-helper/main.c:213
+msgid "Execute revert action"
+msgstr "Plenumi la agon \"malfari\""
+
+#: tvp-svn-helper/main.c:225
+msgid "Execute switch action"
+msgstr "Plenumi la agon \"ŝanĝi\""
+
+#: tvp-svn-helper/main.c:231
+msgid "Execute unlock action"
+msgstr "Plenumi la agon \"malŝlosi\""
+
+#: tvp-svn-helper/main.c:237
+msgid "Execute update action"
+msgstr "Plenumi la agon \"ĝisdatigi\""
+
+#: tvp-svn-helper/main.c:261
+msgid "Changelist Related Options:"
+msgstr "Opcioj rilataj al \"ŝanĝolisto\":"
+
+#: tvp-svn-helper/main.c:265
+msgid "Checkout Related Options:"
+msgstr "Opcioj rilataj al \"elpreni\":"
+
+#: tvp-svn-helper/main.c:269
+msgid "Cleanup Related Options:"
+msgstr "Opcioj rilataj al \"purigi\":"
+
+#: tvp-svn-helper/main.c:273
+msgid "Commit Related Options:"
+msgstr "Opcioj rilataj al \"enmeti\":"
+
+#: tvp-svn-helper/main.c:277
+msgid "Copy Related Options:"
+msgstr "Opcioj rilataj al \"kopii\":"
+
+#: tvp-svn-helper/main.c:281
+msgid "Delete Related Options:"
+msgstr "Opcioj rilataj al \"forigi\":"
+
+#: tvp-svn-helper/main.c:285
+msgid "Diff Related Options:"
+msgstr "Opcioj rilataj al \"diferencoj\":"
+
+#: tvp-svn-helper/main.c:289
+msgid "Export Related Options:"
+msgstr "Opcioj rilataj al \"eksporti\":"
+
+#: tvp-svn-helper/main.c:293
+msgid "Import Related Options:"
+msgstr "Opcioj rilataj al \"importi\":"
+
+#: tvp-svn-helper/main.c:297
+msgid "Lock Related Options:"
+msgstr "Opcioj rilataj al \"ŝlosi\":"
+
+#: tvp-svn-helper/main.c:309
+msgid "Properties Related Options:"
+msgstr "Opcioj rilataj al \"ecoj\":"
+
+#: tvp-svn-helper/main.c:309 tvp-svn-helper/tsh-properties-dialog.c:245
+msgid "Properties"
+msgstr "Ecoj"
+
+#: tvp-svn-helper/main.c:313
+msgid "Resolved Related Options:"
+msgstr "Opcioj rilataj al \"solvita\":"
+
+#: tvp-svn-helper/main.c:317
+msgid "Relocate Related Options:"
+msgstr "Opcioj rilataj al \"transloki\":"
+
+#: tvp-svn-helper/main.c:321
+msgid "Revert Related Options:"
+msgstr "Opcioj rilataj al \"malfari\":"
+
+#: tvp-svn-helper/main.c:329
+msgid "Switch Related Options:"
+msgstr "Opcioj rilataj al \"ŝanĝi\":"
+
+#: tvp-svn-helper/main.c:333
+msgid "Unlock Related Options:"
+msgstr "Opcioj rilataj al \"malŝlosi\":"
+
+#: tvp-svn-helper/main.c:337
+msgid "Update Related Options:"
+msgstr "Opcioj rilataj al \"ĝisdatigi\":"
+
+#: tvp-svn-helper/main.c:382
+msgid "Not enough arguments provided"
+msgstr "Ne sufiĉe da argumentoj donita"
+
+#: tvp-svn-helper/tsh-blame.c:86
+msgid "Blame failed"
+msgstr "Prinotado malsukcesis"
+
+#: tvp-svn-helper/tsh-cleanup.c:53
+#, c-format
+msgid "'%s' is not a local path"
+msgstr "\"%s\" ne estas loka vojo"
+
+#: tvp-svn-helper/tsh-cleanup.c:89
+msgid "Cleanup failed"
+msgstr "Purigado malsukcesis"
+
+#: tvp-svn-helper/tsh-cleanup.c:111
+msgid "Cleanup finished"
+msgstr "Purigado finiĝis"
+
+#: tvp-svn-helper/tsh-cleanup.c:128
+msgid "Cleaning up..."
+msgstr "Purigas..."
+
+#: tvp-svn-helper/tsh-commit.c:238 tvp-svn-helper/tsh-common.c:868
+#: tvp-svn-helper/tsh-common.c:1183 tvp-svn-helper/tsh-copy.c:113
+#: tvp-svn-helper/tsh-delete.c:112 tvp-svn-helper/tsh-import.c:97
+#: tvp-svn-helper/tsh-move.c:103
+#, c-format
+msgid "At revision: %ld"
+msgstr "Ĉe revizio: %ld"
+
+#: tvp-svn-helper/tsh-commit.c:243
+msgid "Nothing to do"
+msgstr "Nenio farenda"
+
+#: tvp-svn-helper/tsh-commit.c:254 tvp-svn-helper/tsh-common.c:583
+#: tvp-svn-helper/tsh-common.c:585 tvp-svn-helper/tsh-common.c:1193
+#: tvp-svn-helper/tsh-copy.c:127 tvp-svn-helper/tsh-delete.c:126
+#: tvp-svn-helper/tsh-import.c:105 tvp-svn-helper/tsh-move.c:117
+msgid "Completed"
+msgstr "Finita"
+
+#: tvp-svn-helper/tsh-commit.c:288
+msgid "Commit Message"
+msgstr "Mesaĝo de enmeto"
+
+#: tvp-svn-helper/tsh-common.c:292
+msgid "Store password a plaintext?"
+msgstr "Ĉu konservi pasvorton kiel klartekston?"
+
+#: tvp-svn-helper/tsh-common.c:572 tvp-svn-helper/tsh-common.c:581
+#: tvp-svn-helper/tsh-common.c:588 tvp-svn-helper/tsh-common.c:779
+#: tvp-svn-helper/tsh-common.c:826 tvp-svn-helper/tsh-common.c:939
+msgid "Added"
+msgstr "Aldonita"
+
+#: tvp-svn-helper/tsh-common.c:573 tvp-svn-helper/tsh-common.c:632
+#: tvp-svn-helper/tsh-common.c:948
+msgid "Copied"
+msgstr "Kopiita"
+
+#: tvp-svn-helper/tsh-common.c:574 tvp-svn-helper/tsh-common.c:580
+#: tvp-svn-helper/tsh-common.c:589 tvp-svn-helper/tsh-common.c:781
+#: tvp-svn-helper/tsh-common.c:829 tvp-svn-helper/tsh-common.c:941
+msgid "Deleted"
+msgstr "Forigita"
+
+#: tvp-svn-helper/tsh-common.c:575
+msgid "Restored"
+msgstr "Restaŭrita"
+
+#: tvp-svn-helper/tsh-common.c:576
+msgid "Reverted"
+msgstr "Malfarita"
+
+#: tvp-svn-helper/tsh-common.c:577
+msgid "Revert failed"
+msgstr "Malfaro malsukcesis"
+
+#: tvp-svn-helper/tsh-common.c:579
+msgid "Skipped"
+msgstr "Preterlasita"
+
+#: tvp-svn-helper/tsh-common.c:582
+msgid "Updated"
+msgstr "Ĝisdatigita"
+
+#: tvp-svn-helper/tsh-common.c:584 tvp-svn-helper/tsh-common.c:586
+#: tvp-svn-helper/tsh-common.c:788
+msgid "External"
+msgstr "Ekstera"
+
+#: tvp-svn-helper/tsh-common.c:587 tvp-svn-helper/tsh-common.c:783
+#: tvp-svn-helper/tsh-common.c:832 tvp-svn-helper/tsh-common.c:944
+msgid "Modified"
+msgstr "Modifita"
+
+#: tvp-svn-helper/tsh-common.c:590 tvp-svn-helper/tsh-common.c:782
+#: tvp-svn-helper/tsh-common.c:835 tvp-svn-helper/tsh-common.c:937
+msgid "Replaced"
+msgstr "Anstataŭigita"
+
+#: tvp-svn-helper/tsh-common.c:591
+msgid "Transmitting"
+msgstr "Transsendas"
+
+#: tvp-svn-helper/tsh-common.c:593 tvp-svn-helper/tsh-common.c:641
+msgid "Locked"
+msgstr "Ŝlosita"
+
+#: tvp-svn-helper/tsh-common.c:594 tvp-svn-helper/tsh-common.c:950
+msgid "Unlocked"
+msgstr "Malŝlosita"
+
+#: tvp-svn-helper/tsh-common.c:595
+msgid "Lock failed"
+msgstr "Ŝlosado malsukcesis"
+
+#: tvp-svn-helper/tsh-common.c:596
+msgid "Unlock failed"
+msgstr "Malŝlosado malsukcesis"
+
+#: tvp-svn-helper/tsh-common.c:597
+msgid "Exists"
+msgstr "Ekzistas"
+
+#: tvp-svn-helper/tsh-common.c:598
+msgid "Changelist set"
+msgstr "Ŝanĝolisto agordita"
+
+#: tvp-svn-helper/tsh-common.c:599
+msgid "Changelist cleared"
+msgstr "Ŝanĝolisto malplenigita"
+
+#: tvp-svn-helper/tsh-common.c:600
+msgid "Changelist moved"
+msgstr "Ŝanĝolisto movita"
+
+#: tvp-svn-helper/tsh-common.c:601
+msgid "Merge begin"
+msgstr "Komenco de kunfando"
+
+#: tvp-svn-helper/tsh-common.c:602
+msgid "Foreign merge begin"
+msgstr "Komenco de fremda kunfando"
+
+#: tvp-svn-helper/tsh-common.c:603
+msgid "Replace"
+msgstr "Anstataŭigi"
+
+#: tvp-svn-helper/tsh-common.c:605
+msgid "Property added"
+msgstr "Eco aldonita"
+
+#: tvp-svn-helper/tsh-common.c:606
+msgid "Property modified"
+msgstr "Eco modifita"
+
+#: tvp-svn-helper/tsh-common.c:607
+msgid "Property deleted"
+msgstr "Eco forigita"
+
+#: tvp-svn-helper/tsh-common.c:608
+msgid "Property nonexisting"
+msgstr "Eco ne ekzistas"
+
+#: tvp-svn-helper/tsh-common.c:609
+msgid "Revision property set"
+msgstr "Revizia eco agordita"
+
+#: tvp-svn-helper/tsh-common.c:610
+msgid "Revision property deleted"
+msgstr "Revizia eco forigita"
+
+#: tvp-svn-helper/tsh-common.c:611
+msgid "Merge completed"
+msgstr "Kunfando finita"
+
+#: tvp-svn-helper/tsh-common.c:612
+msgid "Tree conflict"
+msgstr "Arba konflikto"
+
+#: tvp-svn-helper/tsh-common.c:613
+msgid "External failed"
+msgstr "Ekstera ero malsukcesis"
+
+#: tvp-svn-helper/tsh-common.c:616
+msgid "Started"
+msgstr "Komencita"
+
+#: tvp-svn-helper/tsh-common.c:617
+msgid "Skipped obstruction"
+msgstr "Preterlasis blokitan eron"
+
+#: tvp-svn-helper/tsh-common.c:618
+msgid "Skipped working only"
+msgstr "Preterlasis eron nur en laborkopio"
+
+#: tvp-svn-helper/tsh-common.c:619
+msgid "Skipped access denied"
+msgstr "Preterlasita pro malpermesita aliro"
+
+#: tvp-svn-helper/tsh-common.c:620
+msgid "External removed"
+msgstr "Ekstera ero forigita"
+
+#: tvp-svn-helper/tsh-common.c:621
+msgid "Shadowed add"
+msgstr "Ombrita aldono"
+
+#: tvp-svn-helper/tsh-common.c:622
+msgid "Shadowed update"
+msgstr "Ombrita ĝisdatigo"
+
+#: tvp-svn-helper/tsh-common.c:623
+msgid "Shadowed delete"
+msgstr "Ombrita forigo"
+
+#: tvp-svn-helper/tsh-common.c:624
+msgid "Merge record info"
+msgstr "Registro de kunfandaj informoj"
+
+#: tvp-svn-helper/tsh-common.c:625
+msgid "Upgraded path"
+msgstr "Vojo promociita"
+
+#: tvp-svn-helper/tsh-common.c:626
+msgid "Merge record info begin"
+msgstr "Komenco de registro de kunfandaj informoj"
+
+#: tvp-svn-helper/tsh-common.c:627
+msgid "Merge elide info"
+msgstr "Ellaso de kunfandaj informoj"
+
+#: tvp-svn-helper/tsh-common.c:628
+msgid "Patch"
+msgstr "Flikaĵo"
+
+#: tvp-svn-helper/tsh-common.c:629
+msgid "Applied hunk"
+msgstr "Flikaĵa peco aplikita"
+
+#: tvp-svn-helper/tsh-common.c:630
+msgid "Rejected hunk"
+msgstr "Flikaĵa peco malakceptita"
+
+#: tvp-svn-helper/tsh-common.c:631
+msgid "Hunk already applied"
+msgstr "Flikaĵa peco jam aplikita"
+
+#: tvp-svn-helper/tsh-common.c:633
+msgid "Copied replaced"
+msgstr "Kopiita kaj anstataŭigita"
+
+#: tvp-svn-helper/tsh-common.c:634
+msgid "URL redirect"
+msgstr "URL-alidirekto"
+
+#: tvp-svn-helper/tsh-common.c:635
+msgid "Path nonexistent"
+msgstr "Vojo ne ekzistas"
+
+#: tvp-svn-helper/tsh-common.c:637
+msgid "Conflict"
+msgstr "Konflikto"
+
+#: tvp-svn-helper/tsh-common.c:638 tvp-svn-helper/tsh-common.c:740
+#: tvp-svn-helper/tsh-common.c:780
+msgid "Missing"
+msgstr "Mankas"
+
+#: tvp-svn-helper/tsh-common.c:639
+msgid "Out of date"
+msgstr "Neĝisdata"
+
+#: tvp-svn-helper/tsh-common.c:640
+msgid "No parent"
+msgstr "Neniu patro"
+
+#: tvp-svn-helper/tsh-common.c:642
+msgid "Forbidden by server"
+msgstr "Malpermesita de la servilo"
+
+#: tvp-svn-helper/tsh-common.c:643
+msgid "Skipped conflicted"
+msgstr "Preterlasis konfliktan eron"
+
+#: tvp-svn-helper/tsh-common.c:737
+msgid "Inapplicable"
+msgstr "Neaplikebla"
+
+#: tvp-svn-helper/tsh-common.c:739
+msgid "Unchanged"
+msgstr "Neŝanĝita"
+
+#: tvp-svn-helper/tsh-common.c:741 tvp-svn-helper/tsh-common.c:787
+msgid "Obstructed"
+msgstr "Blokita"
+
+#: tvp-svn-helper/tsh-common.c:742
+msgid "Changed"
+msgstr "Ŝanĝita"
+
+#: tvp-svn-helper/tsh-common.c:743 tvp-svn-helper/tsh-common.c:784
+msgid "Merged"
+msgstr "Kunfandita"
+
+#: tvp-svn-helper/tsh-common.c:744 tvp-svn-helper/tsh-common.c:785
+msgid "Conflicted"
+msgstr "Konflikta"
+
+#: tvp-svn-helper/tsh-common.c:746
+msgid "Source missing"
+msgstr "Fonto mankas"
+
+#. N_("None"),
+#. N_("Unversioned"),
+#: tvp-svn-helper/tsh-common.c:778
+msgid "Normal"
+msgstr "Normala"
+
+#: tvp-svn-helper/tsh-common.c:786
+msgid "Ignored"
+msgstr "Ignorata"
+
+#: tvp-svn-helper/tsh-common.c:789
+msgid "Incomplete"
+msgstr "Nekompleta"
+
+#: tvp-svn-helper/tsh-common.c:1175
+msgid "Error"
+msgstr "Eraro"
+
+#: tvp-svn-helper/tsh-common.c:1188
+msgid "Local action"
+msgstr "Loka ago"
+
+#: tvp-svn-helper/tsh-copy.c:118
+msgid "Local copy"
+msgstr "Loka kopio"
+
+#: tvp-svn-helper/tsh-copy.c:166
+msgid "Copy To"
+msgstr "Kopii al"
+
+#: tvp-svn-helper/tsh-delete.c:117
+msgid "Local delete"
+msgstr "Loka forigo"
+
+#: tvp-svn-helper/tsh-delete.c:159
+msgid "Delete Message"
+msgstr "Mesaĝo de forigo"
+
+#: tvp-svn-helper/tsh-diff.c:212
+msgid "Diff failed"
+msgstr "Komparo malsukcesis"
+
+#. Translators: svn recursion selection
+#. * Self means only this file/direcotry is shown
+#. Translators: svn recursion selection
+#. * Self means only this file/direcotry is updated
+#. Translators: svn recursion selection
+#. * Self means only this file/direcotry is shown
+#: tvp-svn-helper/tsh-diff-dialog.c:149
+#: tvp-svn-helper/tsh-properties-dialog.c:187
+#: tvp-svn-helper/tsh-status-dialog.c:177
+msgid "Self"
+msgstr "Nur ĉi tiu ero"
+
+#. Translators: svn recursion selection
+#. * Immediate files means this file/direcotry and the files it contains are
+#. shown
+#. Translators: svn recursion selection
+#. * Immediate files means this file/direcotry and the files it contains are
+#. updated
+#. Translators: svn recursion selection
+#. * Immediate files means this file/direcotry and the files it contains are
+#. shown
+#: tvp-svn-helper/tsh-diff-dialog.c:158
+#: tvp-svn-helper/tsh-properties-dialog.c:198
+#: tvp-svn-helper/tsh-status-dialog.c:186
+msgid "Immediate files"
+msgstr "Rektaj dosieroj"
+
+#. Translators: svn recursion selection
+#. * Recursive means the list is full recursive
+#. Translators: svn recursion selection
+#. * Recursive means the update is full recursive
+#. Translators: svn recursion selection
+#. * Recursive means the list is full recursive
+#: tvp-svn-helper/tsh-diff-dialog.c:176
+#: tvp-svn-helper/tsh-properties-dialog.c:216
+#: tvp-svn-helper/tsh-status-dialog.c:204
+msgid "Recursive"
+msgstr "Rekursia"
+
+#: tvp-svn-helper/tsh-diff-dialog.c:192
+msgid "Notice ancestry"
+msgstr "Konsideri devenon"
+
+#: tvp-svn-helper/tsh-diff-dialog.c:197
+msgid "Do not show differences for deleted files"
+msgstr "Ne montri diferencojn por forigitaj dosieroj"
+
+#: tvp-svn-helper/tsh-diff-dialog.c:203
+msgid "Show copies as additions"
+msgstr "Montri kopiojn kiel aldonojn"
+
+#: tvp-svn-helper/tsh-diff-dialog.c:358
+msgid "Loading..."
+msgstr "Ŝargado..."
+
+#: tvp-svn-helper/tsh-file-dialog.c:54
+msgid "_Certificate:"
+msgstr "_Atestilo:"
+
+#: tvp-svn-helper/tsh-file-dialog.c:57
+msgid "Select a file"
+msgstr "Elektu dosieron"
+
+#: tvp-svn-helper/tsh-file-dialog.c:65 tvp-svn-helper/tsh-login-dialog.c:78
+#: tvp-svn-helper/tsh-trust-dialog.c:70
+msgid "Remember"
+msgstr "Memori"
+
+#: tvp-svn-helper/tsh-file-dialog.c:70
+msgid "Certificate"
+msgstr "Atestilo"
+
+#: tvp-svn-helper/tsh-import.c:145
+msgid "Import Message"
+msgstr "Mesaĝo de importo"
+
+#: tvp-svn-helper/tsh-log.c:124
+msgid "Log failed"
+msgstr "Protokolo malsukcesis"
+
+#: tvp-svn-helper/tsh-log-dialog.c:210
+msgid "Stop On Copy"
+msgstr "Halti ĉe kopio"
+
+#: tvp-svn-helper/tsh-log-dialog.c:215
+msgid "Show Merged Revisions"
+msgstr "Montri kunfanditajn reviziojn"
+
+#: tvp-svn-helper/tsh-login-dialog.c:59
+msgid "_Username:"
+msgstr "_Uzantnomo:"
+
+#: tvp-svn-helper/tsh-login-dialog.c:68
+msgid "_Password:"
+msgstr "_Pasvorto:"
+
+#: tvp-svn-helper/tsh-login-dialog.c:83
+msgid "Login"
+msgstr "Ensaluti"
+
+#: tvp-svn-helper/tsh-log-message-dialog.c:112
+msgid "Log Message"
+msgstr "Protokola mesaĝo"
+
+#: tvp-svn-helper/tsh-move.c:108
+msgid "Local move"
+msgstr "Loka movo"
+
+#: tvp-svn-helper/tsh-notify-dialog.c:96
+msgid "MIME type"
+msgstr "MIME-tipo"
+
+#: tvp-svn-helper/tsh-notify-dialog.c:111
+msgid "Notification"
+msgstr "Sciigo"
+
+#: tvp-svn-helper/tsh-properties.c:139
+msgid "Set property failed"
+msgstr "Agordo de eco malsukcesis"
+
+#: tvp-svn-helper/tsh-properties.c:185
+msgid "Properties failed"
+msgstr "Ecoj malsukcesis"
+
+#: tvp-svn-helper/tsh-properties-dialog.c:126
+msgid "Value"
+msgstr "Valoro"
+
+#: tvp-svn-helper/tsh-properties-dialog.c:235
+msgid "_Add"
+msgstr "_Aldoni"
+
+#: tvp-svn-helper/tsh-properties-dialog.c:240
+msgid "_Remove"
+msgstr "_Forigi"
+
+#: tvp-svn-helper/tsh-relocate.c:77
+msgid "Relocate failed"
+msgstr "Translokado malsukcesis"
+
+#: tvp-svn-helper/tsh-relocate.c:99
+msgid "Relocate finished"
+msgstr "Translokado finiĝis"
+
+#: tvp-svn-helper/tsh-relocate.c:148
+msgid "Relocating..."
+msgstr "Translokas..."
+
+#: tvp-svn-helper/tsh-relocate-dialog.c:84
+msgid "_From:"
+msgstr "_De:"
+
+#: tvp-svn-helper/tsh-relocate-dialog.c:128
+msgid "_To:"
+msgstr "_Al:"
+
+#: tvp-svn-helper/tsh-status.c:106
+msgid "Status failed"
+msgstr "Stato malsukcesis"
+
+#: tvp-svn-helper/tsh-status-dialog.c:125
+msgid "Prop state"
+msgstr "Stato de ecoj"
+
+#: tvp-svn-helper/tsh-status-dialog.c:131
+msgid "Repo state"
+msgstr "Stato en deponejo"
+
+#: tvp-svn-helper/tsh-status-dialog.c:137
+msgid "Repo prop state"
+msgstr "Stato de ecoj en deponejo"
+
+#: tvp-svn-helper/tsh-status-dialog.c:220
+msgid "Show Unmodified Files"
+msgstr "Montri nemodifitajn dosierojn"
+
+#: tvp-svn-helper/tsh-status-dialog.c:225
+msgid "Show Unversioned Files"
+msgstr "Montri dosierojn sen versikontrolo"
+
+#: tvp-svn-helper/tsh-status-dialog.c:230
+msgid "Show Ignored Files"
+msgstr "Montri ignoratajn dosierojn"
+
+#: tvp-svn-helper/tsh-status-dialog.c:235
+msgid "Hide Externals"
+msgstr "Kaŝi eksterajn erojn"
+
+#: tvp-svn-helper/tsh-status-dialog.c:240
+msgid "Check Repository"
+msgstr "Kontroli deponejon"
+
+#: tvp-svn-helper/tsh-trust-dialog.c:55
+msgid "Certificate is not yet valid."
+msgstr "La atestilo ankoraŭ ne validas."
+
+#: tvp-svn-helper/tsh-trust-dialog.c:58
+msgid "Certificate has expired."
+msgstr "La atestilo eksvalidiĝis."
+
+#: tvp-svn-helper/tsh-trust-dialog.c:61
+msgid "Certificate does not match the remote hostname."
+msgstr "La atestilo ne kongruas kun la nomo de la fora gastiga komputilo."
+
+#: tvp-svn-helper/tsh-trust-dialog.c:64
+msgid "Certificate authority is unknown."
+msgstr "La atestila aŭtoritato estas nekonata."
+
+#: tvp-svn-helper/tsh-trust-dialog.c:67
+msgid "Other failure."
+msgstr "Alia malsukceso."
+
+#: tvp-svn-helper/tsh-trust-dialog.c:74
+msgid "Trust"
+msgstr "Fidi"
