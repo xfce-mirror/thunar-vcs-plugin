@@ -350,7 +350,6 @@ tvp_provider_get_file_menu_items (ThunarxMenuProvider *menu_provider,
   GList              *items = NULL;
   ThunarxMenuItem    *item;
   GList              *lp;
-  gint               n_files = 0;
   gchar              *scheme;
 #ifdef HAVE_SUBVERSION
   gboolean            parent_wc = FALSE;
@@ -370,7 +369,7 @@ tvp_provider_get_file_menu_items (ThunarxMenuProvider *menu_provider,
   file_status = tvp_get_parent_status (files->data);
 
   /* check all supplied files */
-  for (lp = files; lp != NULL; lp = lp->next, ++n_files)
+  for (lp = files; lp != NULL; lp = lp->next)
   {
     /* check if the file is a local file */
     scheme = thunarx_file_info_get_uri_scheme (lp->data);
@@ -428,7 +427,7 @@ tvp_provider_get_file_menu_items (ThunarxMenuProvider *menu_provider,
 
 #ifdef HAVE_GIT
   /* check all supplied files */
-  for (lp = files; lp != NULL; lp = lp->next, ++n_files)
+  for (lp = files; lp != NULL; lp = lp->next)
   {
     /* check if the file is a local file */
     scheme = thunarx_file_info_get_uri_scheme (lp->data);
